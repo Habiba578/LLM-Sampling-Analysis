@@ -1,0 +1,5 @@
+model,top_k,groups,exact_agreement_rate,mean_pairwise_agreement,mean_word_overlap
+llama3.2:latest,20,180,0.4,0.472,0.752
+llama3.2:latest,40,180,0.4,0.472,0.751
+qwen2.5:3b,20,180,0.506,0.561,0.777
+qwen2.5:3b,40,180,0.494,0.556,0.774

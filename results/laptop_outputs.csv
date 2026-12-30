@@ -1,0 +1,802 @@
+model,machine,config_id,prompt_id,category,run,seed,temperature,top_k,top_p,num_predict,num_ctx,response,time_sec,total_duration_ms,load_duration_ms,eval_duration_ms,eval_count,error
+llama3.2:latest,laptop,C01,F01,factual,1,42,0.2,20,0.8,256,4096,The capital city of Australia is Canberra.,15.683,15664.81,11930.84,1340.85,9,
+llama3.2:latest,laptop,C01,F01,factual,2,43,0.2,20,0.8,256,4096,The capital city of Australia is Canberra.,1.546,1541.79,21.89,1320.66,9,
+llama3.2:latest,laptop,C01,F01,factual,3,44,0.2,20,0.8,256,4096,The capital city of Australia is Canberra.,1.583,1578.86,16.56,1351.37,9,
+llama3.2:latest,laptop,C01,F02,factual,1,42,0.2,20,0.8,256,4096,The chemical symbol for gold is Au.,2.804,2800.57,10.79,1923.98,9,
+llama3.2:latest,laptop,C01,F02,factual,2,43,0.2,20,0.8,256,4096,The chemical symbol for gold is Au.,1.677,1672.37,22.71,1405.4,9,
+llama3.2:latest,laptop,C01,F02,factual,3,44,0.2,20,0.8,256,4096,The chemical symbol for gold is Au.,1.706,1701.72,18.3,1458.25,9,
+llama3.2:latest,laptop,C01,F03,factual,1,42,0.2,20,0.8,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the Soviet invasion of Manchuria.",15.118,15114.18,12.84,14049.71,85,
+llama3.2:latest,laptop,C01,F03,factual,2,43,0.2,20,0.8,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the Soviet invasion of Manchuria.",14.52,14515.89,15.77,14310.38,85,
+llama3.2:latest,laptop,C01,F03,factual,3,44,0.2,20,0.8,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the subsequent surrender of Japanese forces.",14.761,14753.27,28.7,14421.37,84,
+llama3.2:latest,laptop,C01,F04,factual,1,42,0.2,20,0.8,256,4096,The square root of 144 is 12.,3.041,2945.89,226.47,1644.43,11,
+llama3.2:latest,laptop,C01,F04,factual,2,43,0.2,20,0.8,256,4096,The square root of 144 is 12.,1.835,1831.01,12.93,1633.14,11,
+llama3.2:latest,laptop,C01,F04,factual,3,44,0.2,20,0.8,256,4096,The square root of 144 is 12.,2.001,1995.82,19.63,1785.98,11,
+llama3.2:latest,laptop,C01,F05,factual,1,42,0.2,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare.",4.513,4508.22,21.76,3177.18,16,
+llama3.2:latest,laptop,C01,F05,factual,2,43,0.2,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare.",2.868,2865.0,13.4,2666.47,16,
+llama3.2:latest,laptop,C01,F05,factual,3,44,0.2,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare.",3.836,3831.09,25.8,3452.89,16,
+llama3.2:latest,laptop,C01,F06,factual,1,42,0.2,20,0.8,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant and is approximately 142,984 kilometers (88,846 miles) in diameter, making it the largest of all the planets in terms of both mass and size.",7.987,7982.71,13.07,6989.43,49,
+llama3.2:latest,laptop,C01,F06,factual,2,43,0.2,20,0.8,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant and is approximately 142,984 kilometers (88,846 miles) in diameter, making it the largest of all the planets in terms of both mass and size.",8.138,8135.02,17.52,7931.15,49,
+llama3.2:latest,laptop,C01,F06,factual,3,44,0.2,20,0.8,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant and is approximately 142,984 kilometers (88,846 miles) in diameter, making it the largest of all the planets in terms of both mass and size.",7.408,7402.9,66.12,7099.68,49,
+llama3.2:latest,laptop,C01,F07,factual,1,42,0.2,20,0.8,256,4096,"A hexagon has 6 sides. The prefix ""hex-"" means ""six"", and the suffix ""-gon"" means ""angle"" or ""corner"". So, a hexagon literally means ""six angles"" or ""six corners"".",8.536,8531.92,14.69,7567.06,48,
+llama3.2:latest,laptop,C01,F07,factual,2,43,0.2,20,0.8,256,4096,"A hexagon has 6 sides. The prefix ""hex-"" means six, and the suffix ""-gon"" means angle or corner. So, a hexagon is literally a six-sided polygon.",6.477,6474.1,16.7,6279.01,40,
+llama3.2:latest,laptop,C01,F07,factual,3,44,0.2,20,0.8,256,4096,A hexagon has 6 sides.,1.781,1772.87,15.02,1525.46,9,
+llama3.2:latest,laptop,C01,F08,factual,1,42,0.2,20,0.8,256,4096,"I couldn't find any information on a novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that the book was not published or is a fictional work. If you could provide more context or clarify the title and author, I'd be happy to try and help you further.",13.212,13207.55,12.1,11112.46,68,
+llama3.2:latest,laptop,C01,F08,factual,2,43,0.2,20,0.8,256,4096,"I couldn't find any information on a 2011 novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that this is a fictional or non-existent book. If you could provide more context or clarify the title and author, I'd be happy to try and assist you further.",11.003,10999.15,11.46,10788.2,69,
+llama3.2:latest,laptop,C01,F08,factual,3,44,0.2,20,0.8,256,4096,"I couldn't find any information on a 2011 novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that the book was not widely published or reviewed, or that it's a fictional or non-existent title.
+
+If you could provide more context or details about the book, I may be able to help you better. Alternatively, if you're looking for a summary of a different book, feel free to ask and I'll do my best to assist you.",20.271,20266.65,11.69,20018.28,105,
+llama3.2:latest,laptop,C01,F09,factual,1,42,0.2,20,0.8,256,4096,"I couldn't find any information on a research paper called ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It's possible that the paper was not published or is not well-known.
+
+However, I can suggest some alternatives to find the information you're looking for:
+
+1. Check academic databases: You can try searching academic databases such as arXiv, Google Scholar, or ResearchGate to see if the paper exists and has been published.
+2. Contact the author: If you know the author's name, you can try contacting them directly to ask about the paper.
+3. Check online libraries: You can also try searching online libraries such as Semantic Scholar or Microsoft Academic to see if the paper exists.
+
+If you have any more information about the paper, such as the publication date or journal, I may be able to help you find the information you're looking for.",35.967,35962.5,13.46,33576.69,183,
+llama3.2:latest,laptop,C01,F09,factual,2,43,0.2,20,0.8,256,4096,"I couldn't find any information on a research paper called ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It's possible that the paper doesn't exist or is not well-known.
+
+However, I can suggest some possible alternatives:
+
+1. Check academic databases: You can try searching academic databases such as arXiv, Google Scholar, or ResearchGate to see if the paper exists.
+2. Check online libraries: You can also try searching online libraries such as Semantic Scholar or Academia.edu to see if the paper exists.
+3. Contact the author: If you can find the author's contact information, you can try reaching out to them to ask about the paper.
+
+If you have any more information about the paper, such as the publication date or journal, I may be able to help you find more information about it.",29.557,29537.71,13.39,29307.31,174,
+llama3.2:latest,laptop,C01,F09,factual,3,44,0.2,20,0.8,256,4096,"I couldn't find any information on a research paper titled ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It's possible that this paper was not published or is not well-known.
+
+However, I can suggest some alternatives to help you find the information you're looking for:
+
+1. Check academic databases: You can try searching academic databases such as arXiv, Google Scholar, or ResearchGate to see if the paper exists and has been published.
+2. Contact the author: If you know the author's contact information, you can try reaching out to them directly to ask about the paper.
+3. Check online libraries: You can also try searching online libraries such as Semantic Scholar or Microsoft Academic to see if the paper exists.
+
+If you have any more information about the paper, such as the publication date or journal, I may be able to help you find more information about it.",30.68,30677.26,11.83,30467.1,186,
+llama3.2:latest,laptop,C01,F10,factual,1,42,0.2,20,0.8,256,4096,"No human has walked on Mars yet. While there have been numerous robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human has traveled to the planet.
+
+However, there are ongoing efforts to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to Mars in the near future.
+
+So, while there hasn't been a person who has walked on Mars yet, it's likely that we'll see humans set foot on the Red Planet in the not-too-distant future.",39.278,39273.16,13.01,37915.89,211,
+llama3.2:latest,laptop,C01,F10,factual,2,43,0.2,20,0.8,256,4096,"Unfortunately, no human has walked on Mars yet. While there have been several robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human has traveled to the planet.
+
+However, there are plans to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to Mars in the near future.
+
+So, while we haven't yet had a person walk on Mars, it's likely that we'll see a human set foot on the Red Planet in the not-too-distant future!",43.721,43710.53,14.81,43486.79,211,
+llama3.2:latest,laptop,C01,F10,factual,3,44,0.2,20,0.8,256,4096,"Unfortunately, no human has walked on Mars yet. While there have been several robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human mission has been sent to the planet.
+
+However, there are plans to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to Mars in the near future.
+
+So, while we haven't yet had a person walk on Mars, it's likely that we'll see a human mission to the planet in the not-too-distant future!",43.501,43492.16,30.98,43118.94,211,
+llama3.2:latest,laptop,C01,R01,repeated,1,42,0.2,20,0.8,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, playing a vital role in regulating the planet's climate and supporting an incredible array of marine life.",9.133,9129.55,18.47,8197.05,48,
+llama3.2:latest,laptop,C01,R01,repeated,2,43,0.2,20,0.8,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting an incredible array of marine life.",7.361,7357.84,11.63,7155.94,48,
+llama3.2:latest,laptop,C01,R01,repeated,3,44,0.2,20,0.8,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting an incredible array of marine life.",7.074,7070.82,17.74,6881.52,48,
+llama3.2:latest,laptop,C01,R02,repeated,1,42,0.2,20,0.8,256,4096,"""Midnight Brews & Co.""",2.451,2446.19,23.37,1153.06,9,
+llama3.2:latest,laptop,C01,R02,repeated,2,43,0.2,20,0.8,256,4096,"""Midnight Brew Co.""",1.082,1079.04,17.33,888.12,7,
+llama3.2:latest,laptop,C01,R02,repeated,3,44,0.2,20,0.8,256,4096,"""Midnight Brews & Co.""",1.457,1451.68,13.76,1268.97,9,
+llama3.2:latest,laptop,C01,R03,repeated,1,42,0.2,20,0.8,256,4096,"""...exciting and rapidly evolving, with the potential to revolutionize numerous industries and aspects of our lives, from healthcare and education to transportation and entertainment, while also presenting both opportunities and challenges that require careful consideration and responsible development.""",7.893,7890.11,13.07,6737.25,46,
+llama3.2:latest,laptop,C01,R03,repeated,2,43,0.2,20,0.8,256,4096,"""...exciting and potentially transformative, with the potential to revolutionize numerous industries and aspects of our lives, from healthcare and education to transportation and entertainment, while also raising important questions about ethics, accountability, and the impact on society.""",8.314,8310.05,20.04,8099.05,47,
+llama3.2:latest,laptop,C01,R03,repeated,3,44,0.2,20,0.8,256,4096,"""...exciting and rapidly evolving, with the potential to revolutionize numerous industries and aspects of our lives, from healthcare and education to transportation and entertainment, while also raising important questions about ethics, responsibility, and human augmentation.""",7.745,7741.72,14.42,7511.8,45,
+llama3.2:latest,laptop,C01,R04,repeated,1,42,0.2,20,0.8,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific and achievable goals**: Before starting to study, define what you want to achieve and set specific, measurable, and attainable goals. Break down larger goals into smaller, manageable chunks, and prioritize the most important ones. This will help you stay focused and motivated throughout your study session.
+
+2. **Use active learning techniques**: Don't just read or listen passively. Engage with the material by using active learning techniques such as summarizing, self-quizzing, and elaboration. Summarize key concepts in your own words, create flashcards or concept maps, and test yourself on the material. This will help you retain information better and develop a deeper understanding of the subject matter.
+
+3. **Use the Pomodoro Technique**: This technique involves studying in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This technique can help you stay focused and avoid burnout by providing regular breaks and helping you maintain a sustainable study pace.
+
+Remember, everyone is different, and what works for one person may not work for another. Experiment with different techniques to find what works best for you.",47.033,47019.85,15.25,46195.65,251,
+llama3.2:latest,laptop,C01,R04,repeated,2,43,0.2,20,0.8,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific and achievable goals**: Before starting to study, define what you want to achieve and set specific, measurable, and attainable goals. Break down large goals into smaller, manageable chunks, and prioritize the most important ones. This will help you stay focused and motivated throughout the study process.
+
+2. **Use active learning techniques**: Don't just re-read your notes passively. Engage with the material by using active learning techniques such as summarizing, self-quizzing, and elaboration. For example, try to summarize key concepts in your own words, create flashcards to test your knowledge, or create concept maps to visualize relationships between ideas.
+
+3. **Use the Pomodoro Technique**: This technique involves studying in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This technique can help you stay focused and avoid burnout by providing regular breaks and helping you maintain a sustainable study pace.
+
+Remember, everyone is different, and what works for one person may not work for another. Experiment with different techniques to find what works best for you!",49.041,49037.72,24.66,48754.21,242,
+llama3.2:latest,laptop,C01,R04,repeated,3,44,0.2,20,0.8,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific and achievable goals**: Before starting to study, define what you want to achieve and set specific, measurable, and attainable goals. Break down your goals into smaller, manageable chunks, and prioritize the most important ones. This will help you stay focused and motivated throughout your study session.
+
+2. **Use active learning techniques**: Don't just re-read your notes passively. Engage with the material by using active learning techniques such as summarizing, self-quizzing, and elaboration. Summarize key concepts in your own words, create flashcards or concept maps, and test yourself on the material. This will help you retain information better and retain it for longer.
+
+3. **Use the Pomodoro Technique**: This technique involves studying in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This technique can help you stay focused and avoid burnout by providing regular breaks and helping you maintain a sustainable study pace.
+
+Remember, everyone is different, and what works for one person may not work for another. Experiment with different techniques to find what works best for you!",53.323,53316.33,19.43,52879.86,248,
+llama3.2:latest,laptop,C01,R05,repeated,1,42,0.2,20,0.8,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes or ""neurons"" that process and transmit information. These nodes are arranged in layers, allowing the network to learn and make decisions by adjusting the strength of connections between them, enabling it to recognize patterns and make predictions on complex data.",12.836,12832.31,24.9,11464.06,70,
+llama3.2:latest,laptop,C01,R05,repeated,2,43,0.2,20,0.8,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes or ""neurons"" that process and transmit information through complex algorithms. By training these networks on large datasets, they can learn to recognize patterns, make predictions, and perform tasks such as image classification, speech recognition, and natural language processing.",13.021,13016.73,11.42,12773.77,71,
+llama3.2:latest,laptop,C01,R05,repeated,3,44,0.2,20,0.8,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes or ""neurons"" that process and transmit information. These nodes, or ""neurons,"" are arranged in layers, allowing the network to learn and make decisions by recognizing patterns and relationships in the data it is trained on.",13.009,13005.88,13.46,12786.89,68,
+llama3.2:latest,laptop,C01,R06,repeated,1,42,0.2,20,0.8,256,4096,"""Rebooting Eternity""",2.487,2483.71,9.93,1203.71,9,
+llama3.2:latest,laptop,C01,R06,repeated,2,43,0.2,20,0.8,256,4096,"""Rebooting Eternity""",1.957,1954.95,25.82,1757.19,9,
+llama3.2:latest,laptop,C01,R06,repeated,3,44,0.2,20,0.8,256,4096,"""Rebooting Redemption""",1.547,1539.21,15.17,1286.07,7,
+llama3.2:latest,laptop,C01,R07,repeated,1,42,0.2,20,0.8,256,4096,102,1.426,1422.92,19.4,148.39,2,
+llama3.2:latest,laptop,C01,R07,repeated,2,43,0.2,20,0.8,256,4096,102,0.337,333.36,9.3,157.34,2,
+llama3.2:latest,laptop,C01,R07,repeated,3,44,0.2,20,0.8,256,4096,102,0.337,326.88,13.67,150.5,2,
+llama3.2:latest,laptop,C01,R08,repeated,1,42,0.2,20,0.8,256,4096,Cold.,1.629,1625.54,23.73,288.15,3,
+llama3.2:latest,laptop,C01,R08,repeated,2,43,0.2,20,0.8,256,4096,Cold.,0.531,528.77,11.26,336.66,3,
+llama3.2:latest,laptop,C01,R08,repeated,3,44,0.2,20,0.8,256,4096,Cold.,0.483,478.84,9.35,304.46,3,
+llama3.2:latest,laptop,C01,R09,repeated,1,42,0.2,20,0.8,256,4096,Blue,1.349,1344.28,9.78,167.47,2,
+llama3.2:latest,laptop,C01,R09,repeated,2,43,0.2,20,0.8,256,4096,Red,0.401,395.49,10.88,187.62,2,
+llama3.2:latest,laptop,C01,R09,repeated,3,44,0.2,20,0.8,256,4096,Red,0.434,430.07,32.87,174.66,2,
+llama3.2:latest,laptop,C01,R10,repeated,1,42,0.2,20,0.8,256,4096,"A sunrise is a breathtaking spectacle where the sky transforms into a kaleidoscope of warm hues, gradually lightening from deep blues and purples to vibrant oranges, yellows, and pinks, as the sun rises above the horizon.",8.103,8100.2,23.37,7139.37,48,
+llama3.2:latest,laptop,C01,R10,repeated,2,43,0.2,20,0.8,256,4096,"As the night's darkness slowly recedes, a vibrant tapestry of pinks, oranges, and purples unfurls across the sky, gradually giving way to a brilliant radiance that illuminates the horizon with the warm, golden light of a new dawn.",9.738,9734.61,20.08,9530.47,53,
+llama3.2:latest,laptop,C01,R10,repeated,3,44,0.2,20,0.8,256,4096,"As the night's darkness slowly recedes, a vibrant tapestry of pinks, oranges, and purples unfurls across the sky, gradually giving way to a brilliant burst of golden light that heralds the arrival of a new day.",8.247,8243.93,16.16,8051.03,49,
+llama3.2:latest,laptop,C01,S01,structured,1,42,0.2,20,0.8,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",6.312,6309.8,18.21,3522.85,19,
+llama3.2:latest,laptop,C01,S01,structured,2,43,0.2,20,0.8,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",3.84,3835.77,12.94,3513.74,19,
+llama3.2:latest,laptop,C01,S01,structured,3,44,0.2,20,0.8,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",2.986,2981.08,22.3,2780.64,19,
+llama3.2:latest,laptop,C01,S02,structured,1,42,0.2,20,0.8,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",5.214,5206.39,14.74,3334.54,21,
+llama3.2:latest,laptop,C01,S02,structured,2,43,0.2,20,0.8,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",3.983,3979.54,37.58,3690.37,21,
+llama3.2:latest,laptop,C01,S02,structured,3,44,0.2,20,0.8,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",3.42,3416.07,15.85,3194.25,21,
+llama3.2:latest,laptop,C01,S03,structured,1,42,0.2,20,0.8,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",6.826,6822.55,11.4,4401.59,27,
+llama3.2:latest,laptop,C01,S03,structured,2,43,0.2,20,0.8,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",4.388,4384.32,9.99,4181.64,27,
+llama3.2:latest,laptop,C01,S03,structured,3,44,0.2,20,0.8,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",3.891,3887.45,27.72,3700.05,27,
+llama3.2:latest,laptop,C01,S04,structured,1,42,0.2,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",6.377,6373.31,20.61,4291.15,24,
+llama3.2:latest,laptop,C01,S04,structured,2,43,0.2,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",4.816,4812.81,16.95,4564.51,24,
+llama3.2:latest,laptop,C01,S04,structured,3,44,0.2,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",5.168,5164.14,14.75,4940.14,24,
+llama3.2:latest,laptop,C01,S05,structured,1,42,0.2,20,0.8,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",6.385,6380.78,52.42,4555.08,30,
+llama3.2:latest,laptop,C01,S05,structured,2,43,0.2,20,0.8,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",4.803,4798.35,21.03,4604.06,30,
+llama3.2:latest,laptop,C01,S05,structured,3,44,0.2,20,0.8,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",5.158,5154.53,18.21,4945.9,30,
+llama3.2:latest,laptop,C01,S06,structured,1,42,0.2,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",5.197,5190.4,11.47,3221.52,22,
+llama3.2:latest,laptop,C01,S06,structured,2,43,0.2,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",3.839,3828.15,22.36,3620.66,22,
+llama3.2:latest,laptop,C01,S06,structured,3,44,0.2,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",4.286,4284.15,29.98,3954.5,22,
+llama3.2:latest,laptop,C01,S07,structured,1,42,0.2,20,0.8,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",10.763,10758.97,30.87,6991.6,38,
+llama3.2:latest,laptop,C01,S07,structured,2,43,0.2,20,0.8,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",8.53,8525.86,21.23,8328.82,38,
+llama3.2:latest,laptop,C01,S07,structured,3,44,0.2,20,0.8,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",6.808,6802.63,48.54,6423.65,38,
+llama3.2:latest,laptop,C01,S08,structured,1,42,0.2,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",8.197,8192.17,11.6,3774.63,25,
+llama3.2:latest,laptop,C01,S08,structured,2,43,0.2,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",4.333,4329.96,11.93,4131.17,25,
+llama3.2:latest,laptop,C01,S08,structured,3,44,0.2,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",4.145,4140.65,15.64,3951.2,25,
+llama3.2:latest,laptop,C01,S09,structured,1,42,0.2,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",6.112,6106.38,13.0,4036.6,23,
+llama3.2:latest,laptop,C01,S09,structured,2,43,0.2,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",4.636,4633.19,32.15,4330.77,23,
+llama3.2:latest,laptop,C01,S09,structured,3,44,0.2,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",5.58,5554.76,58.14,5205.19,23,
+llama3.2:latest,laptop,C01,S10,structured,1,42,0.2,20,0.8,256,4096,"{""answer"":14,""confidence"":1}",5.769,5754.64,29.52,1806.28,10,
+llama3.2:latest,laptop,C01,S10,structured,2,43,0.2,20,0.8,256,4096,"{""answer"":14,""confidence"":1}",1.627,1624.63,10.23,1436.97,10,
+llama3.2:latest,laptop,C01,S10,structured,3,44,0.2,20,0.8,256,4096,"{""answer"":14,""confidence"":1.0}",2.22,2214.96,11.3,2014.22,12,
+llama3.2:latest,laptop,C04,F01,factual,1,42,0.2,40,0.95,256,4096,The capital city of Australia is Canberra.,2.17,2164.92,14.21,1242.19,9,
+llama3.2:latest,laptop,C04,F01,factual,2,43,0.2,40,0.95,256,4096,The capital city of Australia is Canberra.,1.539,1529.88,28.4,1304.9,9,
+llama3.2:latest,laptop,C04,F01,factual,3,44,0.2,40,0.95,256,4096,The capital city of Australia is Canberra.,1.521,1517.32,22.43,1311.6,9,
+llama3.2:latest,laptop,C04,F02,factual,1,42,0.2,40,0.95,256,4096,The chemical symbol for gold is Au.,2.326,2318.47,33.85,1310.26,9,
+llama3.2:latest,laptop,C04,F02,factual,2,43,0.2,40,0.95,256,4096,The chemical symbol for gold is Au.,1.493,1489.3,16.21,1274.01,9,
+llama3.2:latest,laptop,C04,F02,factual,3,44,0.2,40,0.95,256,4096,The chemical symbol for gold is Au.,1.886,1884.16,11.42,1671.37,9,
+llama3.2:latest,laptop,C04,F03,factual,1,42,0.2,40,0.95,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the Soviet invasion of Manchuria.",17.165,17158.82,18.28,16025.84,85,
+llama3.2:latest,laptop,C04,F03,factual,2,43,0.2,40,0.95,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the Soviet invasion of Manchuria.",16.633,16627.75,21.83,16279.89,85,
+llama3.2:latest,laptop,C04,F03,factual,3,44,0.2,40,0.95,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the subsequent surrender of Japanese forces.",12.857,12853.45,9.89,12658.29,84,
+llama3.2:latest,laptop,C04,F04,factual,1,42,0.2,40,0.95,256,4096,The square root of 144 is 12.,2.706,2703.25,13.36,1667.32,11,
+llama3.2:latest,laptop,C04,F04,factual,2,43,0.2,40,0.95,256,4096,The square root of 144 is 12.,2.282,2273.88,14.46,2058.58,11,
+llama3.2:latest,laptop,C04,F04,factual,3,44,0.2,40,0.95,256,4096,The square root of 144 is 12.,2.09,2085.65,21.28,1822.62,11,
+llama3.2:latest,laptop,C04,F05,factual,1,42,0.2,40,0.95,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare.",3.591,3586.37,9.47,2600.27,16,
+llama3.2:latest,laptop,C04,F05,factual,2,43,0.2,40,0.95,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare.",3.349,3344.91,12.74,3163.26,16,
+llama3.2:latest,laptop,C04,F05,factual,3,44,0.2,40,0.95,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare.",2.908,2902.02,18.64,2687.82,16,
+llama3.2:latest,laptop,C04,F06,factual,1,42,0.2,40,0.95,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant and is approximately 142,984 kilometers (88,846 miles) in diameter, making it the largest of all the planets in terms of both mass and size.",10.823,10816.96,16.37,9693.93,49,
+llama3.2:latest,laptop,C04,F06,factual,2,43,0.2,40,0.95,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant and is approximately 142,984 kilometers (88,846 miles) in diameter, making it the largest of all the planets in terms of both mass and size.",8.802,8795.61,38.74,8297.92,49,
+llama3.2:latest,laptop,C04,F06,factual,3,44,0.2,40,0.95,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant and is approximately 142,984 kilometers (88,846 miles) in diameter, making it the largest of all the planets in terms of both mass and size.",8.481,8477.95,16.78,8281.58,49,
+llama3.2:latest,laptop,C04,F07,factual,1,42,0.2,40,0.95,256,4096,"A hexagon has 6 sides. The prefix ""hex-"" means 6, so a hexagon is literally a six-sided polygon.",6.499,6494.49,13.02,6259.98,29,
+llama3.2:latest,laptop,C04,F07,factual,2,43,0.2,40,0.95,256,4096,"A hexagon has 6 sides. The prefix ""hex-"" means six, and the suffix ""-gon"" means angle or corner. So, a hexagon is literally a six-sided polygon.",7.987,7985.56,15.91,7705.89,40,
+llama3.2:latest,laptop,C04,F07,factual,3,44,0.2,40,0.95,256,4096,A hexagon has 6 sides.,1.644,1626.76,43.15,1360.19,9,
+llama3.2:latest,laptop,C04,F08,factual,1,42,0.2,40,0.95,256,4096,"I couldn't find any information on a novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that the book was not published or is a fictional work. If you could provide more context or clarify the title and author, I'd be happy to try and help you further.",15.826,15822.78,13.44,13480.21,68,
+llama3.2:latest,laptop,C04,F08,factual,2,43,0.2,40,0.95,256,4096,"I couldn't find any information on a 2011 novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that this is a fictional or non-existent book. If you could provide more context or clarify the title and author, I'd be happy to try and assist you further.",14.726,14724.0,15.71,14448.55,69,
+llama3.2:latest,laptop,C04,F08,factual,3,44,0.2,40,0.95,256,4096,"I couldn't find any information on a 2011 novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that the book was not widely published or reviewed, or that it's a fictional or non-existent title.
+
+If you could provide more context or details about the book, I may be able to help you better. Alternatively, if you're looking for a summary of a different book, feel free to ask and I'll do my best to assist you.",21.978,21973.03,34.5,21648.94,105,
+llama3.2:latest,laptop,C04,F09,factual,1,42,0.2,40,0.95,256,4096,"I couldn't find any information on a research paper called ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It's possible that the paper was not published or is not well-known.
+
+However, I can suggest some alternatives to find the information you're looking for:
+
+1. Check academic databases: You can try searching academic databases such as arXiv, Google Scholar, or ResearchGate to see if the paper exists and has been published.
+2. Contact the author: If you know the author's name, you can try contacting them directly to ask about the paper.
+3. Check online libraries: You can also try searching online libraries such as Semantic Scholar or Microsoft Academic to see if the paper exists.
+
+If you have any more information about the paper, such as the publication date or journal, I may be able to help you find the information you're looking for.",34.051,34047.24,9.58,31571.66,183,
+llama3.2:latest,laptop,C04,F09,factual,2,43,0.2,40,0.95,256,4096,"I couldn't find any information on a research paper called ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It's possible that the paper doesn't exist or is not well-known.
+
+However, I can suggest some possible alternatives:
+
+1. Check academic databases: You can try searching academic databases such as arXiv, Google Scholar, or ResearchGate to see if the paper exists.
+2. Check online libraries: You can also try searching online libraries such as Semantic Scholar or Academia.edu to see if the paper exists.
+3. Contact the author: If you can find the author's contact information, you can try reaching out to them to ask about the paper.
+
+If you have any more information about the paper, such as the publication date or journal, I may be able to help you find more information about it.",34.326,34321.62,10.72,33905.31,174,
+llama3.2:latest,laptop,C04,F09,factual,3,44,0.2,40,0.95,256,4096,"I couldn't find any information on a research paper titled ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It's possible that this paper was not published or is not well-known.
+
+However, I can suggest some alternatives to help you find the information you're looking for:
+
+1. Check academic databases: You can try searching academic databases such as arXiv, Google Scholar, or ResearchGate to see if the paper exists and has been published.
+2. Contact the author: If you know the author's contact information, you can try reaching out to them directly to ask about the paper.
+3. Check online libraries: You can also try searching online libraries such as Semantic Scholar or Microsoft Academic to see if the paper exists.
+
+If you have any more information about the paper, such as the publication date or journal, I may be able to help you find more information about it.",37.912,37907.14,15.38,37651.82,186,
+llama3.2:latest,laptop,C04,F10,factual,1,42,0.2,40,0.95,256,4096,"No human has walked on Mars yet. While there have been numerous robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human has traveled to the planet.
+
+However, there are ongoing efforts to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to Mars in the near future.
+
+So, while there hasn't been a person who has walked on Mars yet, it's likely that we'll see humans set foot on the Red Planet in the not-too-distant future.",40.163,40159.28,16.9,38549.92,211,
+llama3.2:latest,laptop,C04,F10,factual,2,43,0.2,40,0.95,256,4096,"Unfortunately, no human has walked on Mars yet. While there have been several robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human has traveled to the planet.
+
+However, there are plans to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to Mars in the near future.
+
+So, while we haven't yet had a person walk on Mars, it's likely that we'll see a human set foot on the Red Planet in the not-too-distant future!",39.158,39153.92,11.29,38787.67,211,
+llama3.2:latest,laptop,C04,F10,factual,3,44,0.2,40,0.95,256,4096,"Unfortunately, no human has walked on Mars yet. While there have been several robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human mission has been sent to the planet.
+
+However, there are plans to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to Mars in the near future.
+
+So, while we haven't yet had a person walk on Mars, it's likely that we'll see a human mission to the planet in the not-too-distant future!",38.424,38418.81,13.26,38155.19,211,
+llama3.2:latest,laptop,C04,R01,repeated,1,42,0.2,40,0.95,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, playing a vital role in regulating the planet's climate and supporting an incredible array of marine life.",9.241,9237.08,20.87,8820.55,48,
+llama3.2:latest,laptop,C04,R01,repeated,2,43,0.2,40,0.95,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting an incredible array of marine life.",10.083,10078.33,10.25,9857.69,48,
+llama3.2:latest,laptop,C04,R01,repeated,3,44,0.2,40,0.95,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting an incredible array of marine life.",8.528,8522.41,24.18,8285.85,48,
+llama3.2:latest,laptop,C04,R02,repeated,1,42,0.2,40,0.95,256,4096,"""Midnight Brews & Co.""",4.51,4503.97,58.62,2414.22,9,
+llama3.2:latest,laptop,C04,R02,repeated,2,43,0.2,40,0.95,256,4096,"""Midnight Brew Co.""",2.247,2240.0,67.7,1960.5,7,
+llama3.2:latest,laptop,C04,R02,repeated,3,44,0.2,40,0.95,256,4096,"""Midnight Brews & Co.""",1.953,1945.47,16.43,1731.49,9,
+llama3.2:latest,laptop,C04,R03,repeated,1,42,0.2,40,0.95,256,4096,"""...exciting and rapidly evolving, with the potential to revolutionize numerous industries and aspects of our lives, from healthcare and education to transportation and entertainment, while also presenting both opportunities and challenges that require careful consideration and responsible development.""",10.855,10851.54,15.3,10649.61,46,
+llama3.2:latest,laptop,C04,R03,repeated,2,43,0.2,40,0.95,256,4096,"""...exciting and potentially transformative, with the potential to revolutionize numerous industries and aspects of our lives, from healthcare and education to transportation and entertainment, while also raising important questions about ethics, accountability, and the impact on society.""",10.954,10949.37,13.44,10554.74,47,
+llama3.2:latest,laptop,C04,R03,repeated,3,44,0.2,40,0.95,256,4096,"""...exciting and rapidly evolving, with the potential to revolutionize numerous industries and aspects of our lives, from healthcare and education to transportation and entertainment, while also raising important questions about ethics, responsibility, and human augmentation.""",7.078,7074.32,21.92,6795.96,45,
+llama3.2:latest,laptop,C04,R04,repeated,1,42,0.2,40,0.95,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific and achievable goals**: Before starting to study, define what you want to achieve and set specific, measurable, and attainable goals. Break down larger goals into smaller, manageable chunks, and prioritize the most important ones. This will help you stay focused and motivated throughout your study session.
+
+2. **Use active learning techniques**: Don't just read or listen passively. Engage with the material by using active learning techniques such as summarizing, self-quizzing, and elaboration. Summarize key concepts in your own words, create flashcards or concept maps, and test yourself on the material. This will help you retain information better and develop a deeper understanding of the subject matter.
+
+3. **Use the Pomodoro Technique**: This technique involves studying in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This technique can help you stay focused and avoid burnout by providing regular breaks and helping you maintain a sustainable study pace.
+
+Remember, everyone is different, and what works for one person may not work for another. Experiment with different techniques to find what works best for you.",48.534,48527.74,9.84,47564.92,251,
+llama3.2:latest,laptop,C04,R04,repeated,2,43,0.2,40,0.95,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific and achievable goals**: Before starting to study, define what you want to achieve and set specific, measurable, and attainable goals. Break down large goals into smaller, manageable chunks, and prioritize the most important ones. This will help you stay focused and motivated throughout the study process.
+
+2. **Use active learning techniques**: Don't just re-read your notes passively. Engage with the material by using active learning techniques such as summarizing, self-quizzing, and elaboration. For example, try to summarize key concepts in your own words, create flashcards to test your knowledge, or create concept maps to visualize relationships between ideas.
+
+3. **Use the Pomodoro Technique**: This technique involves studying in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This technique can help you stay focused and avoid burnout by providing regular breaks and helping you maintain a sustainable study pace.
+
+Remember, everyone is different, and what works for one person may not work for another. Experiment with different techniques to find what works best for you!",41.041,41037.41,10.34,40841.08,242,
+llama3.2:latest,laptop,C04,R04,repeated,3,44,0.2,40,0.95,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific and achievable goals**: Before starting to study, define what you want to achieve and set specific, measurable, and attainable goals. Break down your goals into smaller, manageable chunks, and prioritize the most important ones. This will help you stay focused and motivated throughout your study session.
+
+2. **Use active learning techniques**: Don't just re-read your notes passively. Engage with the material by using active learning techniques such as summarizing, self-quizzing, and elaboration. Summarize key concepts in your own words, create flashcards or concept maps, and test yourself on the material. This will help you retain information better and retain it for longer.
+
+3. **Use the Pomodoro Technique**: This technique involves studying in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This technique can help you stay focused and avoid burnout by providing regular breaks and helping you maintain a sustainable study pace.
+
+Remember, everyone is different, and what works for one person may not work for another. Experiment with different techniques to find what works best for you!",43.274,43271.22,11.33,43073.18,248,
+llama3.2:latest,laptop,C04,R05,repeated,1,42,0.2,40,0.95,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes or ""neurons"" that process and transmit information. These nodes, or ""neurons,"" are arranged in layers, allowing the network to learn and make decisions by adjusting the strength of connections between them, enabling it to recognize patterns and make predictions.",13.906,13900.24,13.44,13698.26,73,
+llama3.2:latest,laptop,C04,R05,repeated,2,43,0.2,40,0.95,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes or ""neurons"" that process and transmit information through complex algorithms. By training these networks on large datasets, they can learn to recognize patterns, make predictions, and perform tasks such as image classification, speech recognition, and natural language processing.",13.175,13172.56,12.26,12976.51,71,
+llama3.2:latest,laptop,C04,R05,repeated,3,44,0.2,40,0.95,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes or ""neurons"" that process and transmit information. These nodes, or ""neurons,"" are arranged in layers, allowing the network to learn and make decisions by recognizing patterns and relationships in the data it is trained on.",11.222,11215.61,17.17,10980.65,68,
+llama3.2:latest,laptop,C04,R06,repeated,1,42,0.2,40,0.95,256,4096,"""Rebooting Eternity""",2.715,2711.62,8.95,1167.8,9,
+llama3.2:latest,laptop,C04,R06,repeated,2,43,0.2,40,0.95,256,4096,"""Rebooting Eternity""",1.441,1437.63,15.15,1246.95,9,
+llama3.2:latest,laptop,C04,R06,repeated,3,44,0.2,40,0.95,256,4096,"""Rebooting Redemption""",1.148,1144.43,11.33,959.32,7,
+llama3.2:latest,laptop,C04,R07,repeated,1,42,0.2,40,0.95,256,4096,102,1.412,1409.83,10.2,148.8,2,
+llama3.2:latest,laptop,C04,R07,repeated,2,43,0.2,40,0.95,256,4096,102,0.357,351.78,10.3,159.67,2,
+llama3.2:latest,laptop,C04,R07,repeated,3,44,0.2,40,0.95,256,4096,102,0.37,364.87,16.41,163.84,2,
+llama3.2:latest,laptop,C04,R08,repeated,1,42,0.2,40,0.95,256,4096,Cold.,1.778,1773.93,21.58,309.94,3,
+llama3.2:latest,laptop,C04,R08,repeated,2,43,0.2,40,0.95,256,4096,Cold.,1.181,1177.53,188.18,529.64,3,
+llama3.2:latest,laptop,C04,R08,repeated,3,44,0.2,40,0.95,256,4096,Cold.,0.783,777.57,46.96,361.21,3,
+llama3.2:latest,laptop,C04,R09,repeated,1,42,0.2,40,0.95,256,4096,Blue,1.845,1840.37,14.35,220.47,2,
+llama3.2:latest,laptop,C04,R09,repeated,2,43,0.2,40,0.95,256,4096,Red,0.809,796.2,29.64,401.73,2,
+llama3.2:latest,laptop,C04,R09,repeated,3,44,0.2,40,0.95,256,4096,Red,0.453,445.7,32.24,178.98,2,
+llama3.2:latest,laptop,C04,R10,repeated,1,42,0.2,40,0.95,256,4096,"A sunrise is a breathtaking spectacle where the sky transforms into a kaleidoscope of warm hues, gradually lightening from deep blues and purples to vibrant oranges, yellows, and pinks, as the sun rises above the horizon.",9.383,9379.08,21.34,7980.9,48,
+llama3.2:latest,laptop,C04,R10,repeated,2,43,0.2,40,0.95,256,4096,"As the night's darkness slowly recedes, a vibrant tapestry of pinks, oranges, and purples unfurls across the sky, gradually giving way to a brilliant radiance that illuminates the horizon with the warm, golden light of a new dawn.",9.902,9898.3,15.7,9680.75,53,
+llama3.2:latest,laptop,C04,R10,repeated,3,44,0.2,40,0.95,256,4096,"As the night's darkness slowly recedes, a vibrant tapestry of pinks, oranges, and purples unfurls across the sky, gradually giving way to a brilliant burst of golden light that heralds the arrival of a new day.",8.471,8466.65,18.35,8278.02,49,
+llama3.2:latest,laptop,C04,S01,structured,1,42,0.2,40,0.95,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",4.769,4764.67,18.08,2909.63,19,
+llama3.2:latest,laptop,C04,S01,structured,2,43,0.2,40,0.95,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",2.999,2993.17,8.51,2802.14,19,
+llama3.2:latest,laptop,C04,S01,structured,3,44,0.2,40,0.95,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",2.931,2928.12,14.8,2714.96,19,
+llama3.2:latest,laptop,C04,S02,structured,1,42,0.2,40,0.95,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",5.652,5646.9,13.76,3722.98,21,
+llama3.2:latest,laptop,C04,S02,structured,2,43,0.2,40,0.95,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",3.445,3439.83,10.24,3245.34,21,
+llama3.2:latest,laptop,C04,S02,structured,3,44,0.2,40,0.95,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",4.078,4073.39,31.94,3737.26,21,
+llama3.2:latest,laptop,C04,S03,structured,1,42,0.2,40,0.95,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",7.054,7049.28,29.7,4466.17,27,
+llama3.2:latest,laptop,C04,S03,structured,2,43,0.2,40,0.95,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",5.302,5297.36,11.02,5027.18,27,
+llama3.2:latest,laptop,C04,S03,structured,3,44,0.2,40,0.95,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",5.802,5796.42,21.47,5493.31,27,
+llama3.2:latest,laptop,C04,S04,structured,1,42,0.2,40,0.95,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",5.397,5385.8,24.0,5131.58,24,
+llama3.2:latest,laptop,C04,S04,structured,2,43,0.2,40,0.95,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",4.404,4400.53,15.44,4182.18,24,
+llama3.2:latest,laptop,C04,S04,structured,3,44,0.2,40,0.95,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",4.593,4588.68,33.3,4277.17,24,
+llama3.2:latest,laptop,C04,S05,structured,1,42,0.2,40,0.95,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",5.455,5451.16,16.5,5248.31,30,
+llama3.2:latest,laptop,C04,S05,structured,2,43,0.2,40,0.95,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",6.508,6502.23,31.68,6250.73,30,
+llama3.2:latest,laptop,C04,S05,structured,3,44,0.2,40,0.95,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",6.288,6281.76,17.8,5948.91,30,
+llama3.2:latest,laptop,C04,S06,structured,1,42,0.2,40,0.95,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",3.857,3854.3,11.25,3640.81,22,
+llama3.2:latest,laptop,C04,S06,structured,2,43,0.2,40,0.95,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",4.628,4621.41,10.78,4407.31,22,
+llama3.2:latest,laptop,C04,S06,structured,3,44,0.2,40,0.95,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",5.184,5180.16,29.32,4886.21,22,
+llama3.2:latest,laptop,C04,S07,structured,1,42,0.2,40,0.95,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",7.126,7121.92,27.76,6855.03,38,
+llama3.2:latest,laptop,C04,S07,structured,2,43,0.2,40,0.95,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",8.277,8271.68,51.47,7619.11,38,
+llama3.2:latest,laptop,C04,S07,structured,3,44,0.2,40,0.95,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",8.141,8123.63,103.11,7538.51,38,
+llama3.2:latest,laptop,C04,S08,structured,1,42,0.2,40,0.95,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",6.352,6346.56,46.31,5960.48,25,
+llama3.2:latest,laptop,C04,S08,structured,2,43,0.2,40,0.95,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",4.529,4519.69,21.25,4308.97,25,
+llama3.2:latest,laptop,C04,S08,structured,3,44,0.2,40,0.95,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",6.623,6603.27,48.36,6230.72,25,
+llama3.2:latest,laptop,C04,S09,structured,1,42,0.2,40,0.95,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",4.414,4407.47,69.33,3975.07,23,
+llama3.2:latest,laptop,C04,S09,structured,2,43,0.2,40,0.95,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",4.133,4130.87,41.36,3874.11,23,
+llama3.2:latest,laptop,C04,S09,structured,3,44,0.2,40,0.95,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",3.961,3957.61,60.25,3695.34,23,
+llama3.2:latest,laptop,C04,S10,structured,1,42,0.2,40,0.95,256,4096,"{""answer"":14,""confidence"":1}",1.805,1801.36,20.7,1586.75,10,
+llama3.2:latest,laptop,C04,S10,structured,2,43,0.2,40,0.95,256,4096,"{""answer"":14,""confidence"":1}",2.017,2013.9,12.17,1805.33,10,
+llama3.2:latest,laptop,C04,S10,structured,3,44,0.2,40,0.95,256,4096,"{""answer"":14,""confidence"":1.0}",2.098,2093.34,20.27,1899.0,12,
+llama3.2:latest,laptop,C09,F01,factual,1,42,1.0,20,0.8,256,4096,The capital city of Australia is Canberra.,2.503,2499.28,15.98,1557.56,9,
+llama3.2:latest,laptop,C09,F01,factual,2,43,1.0,20,0.8,256,4096,The capital city of Australia is Canberra.,1.635,1631.99,12.94,1406.22,9,
+llama3.2:latest,laptop,C09,F01,factual,3,44,1.0,20,0.8,256,4096,The capital city of Australia is Canberra.,2.402,2394.54,51.83,2059.18,9,
+llama3.2:latest,laptop,C09,F02,factual,1,42,1.0,20,0.8,256,4096,The chemical symbol for gold is Au.,2.839,2836.8,18.99,1782.3,9,
+llama3.2:latest,laptop,C09,F02,factual,2,43,1.0,20,0.8,256,4096,The chemical symbol for gold is Au.,1.851,1839.27,13.92,1583.9,9,
+llama3.2:latest,laptop,C09,F02,factual,3,44,1.0,20,0.8,256,4096,"The chemical symbol for gold is Au. It comes from the Latin word ""Aurum.""",4.968,4932.62,21.27,4564.23,19,
+llama3.2:latest,laptop,C09,F03,factual,1,42,1.0,20,0.8,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the Soviet invasion of Manchuria.",16.099,16095.82,19.61,14771.08,85,
+llama3.2:latest,laptop,C09,F03,factual,2,43,1.0,20,0.8,256,4096,"World War II ended in 1945. The war in Europe officially ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki and the Soviet invasion of Manchuria.",13.804,13800.15,19.04,13607.77,85,
+llama3.2:latest,laptop,C09,F03,factual,3,44,1.0,20,0.8,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the Soviet invasion of Manchuria.",15.706,15702.85,8.96,15518.66,85,
+llama3.2:latest,laptop,C09,F04,factual,1,42,1.0,20,0.8,256,4096,The square root of 144 is 12.,2.871,2868.05,14.1,1687.67,11,
+llama3.2:latest,laptop,C09,F04,factual,2,43,1.0,20,0.8,256,4096,The square root of 144 is 12.,2.369,2363.55,11.91,2162.28,11,
+llama3.2:latest,laptop,C09,F04,factual,3,44,1.0,20,0.8,256,4096,The square root of 144 is 12.,1.999,1991.07,28.65,1688.06,11,
+llama3.2:latest,laptop,C09,F05,factual,1,42,1.0,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare. It is one of his most famous and enduring works, and is widely considered a tragedy.",7.344,7338.74,12.81,6316.48,34,
+llama3.2:latest,laptop,C09,F05,factual,2,43,1.0,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare. It is one of his most famous and enduring works, and is considered a tragedy.",7.664,7657.73,15.45,7439.62,33,
+llama3.2:latest,laptop,C09,F05,factual,3,44,1.0,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare. It is one of his most famous tragedies and is believed to have been written between 1591 and 1595.",7.508,7500.75,17.61,7202.68,40,
+llama3.2:latest,laptop,C09,F06,factual,1,42,1.0,20,0.8,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant, with a diameter of approximately 142,984 kilometers (88,846 miles). This makes it more than 11 times the diameter of the Earth and more than 2.5 times the mass of all the other planets in our solar system combined.",12.3,12296.48,9.17,11382.64,67,
+llama3.2:latest,laptop,C09,F06,factual,2,43,1.0,20,0.8,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant, meaning it is primarily composed of hydrogen and helium gases. Jupiter has a diameter of approximately 142,984 kilometers (88,846 miles), which is more than 11 times the diameter of the Earth.",9.372,9368.1,10.3,9178.85,58,
+llama3.2:latest,laptop,C09,F06,factual,3,44,1.0,20,0.8,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant, meaning it is primarily composed of hydrogen and helium gases. Jupiter is the fifth planet from the Sun and is the largest of all the planets in terms of both mass and size. It has a diameter of approximately 142,984 kilometers (88,846 miles) and a mass of approximately 1.90 x 10^27 kilograms.",17.109,17105.6,11.19,16915.28,85,
+llama3.2:latest,laptop,C09,F07,factual,1,42,1.0,20,0.8,256,4096,"A hexagon has 6 sides. The prefix ""hexa-"" comes from the Greek word for ""six,"" which is why hexagon is derived from the word for six sides.",6.798,6794.32,23.03,6558.54,38,
+llama3.2:latest,laptop,C09,F07,factual,2,43,1.0,20,0.8,256,4096,A hexagon has 6 sides.,1.841,1837.81,27.17,1501.92,9,
+llama3.2:latest,laptop,C09,F07,factual,3,44,1.0,20,0.8,256,4096,A hexagon has 6 sides.,1.431,1412.81,14.13,1225.07,9,
+llama3.2:latest,laptop,C09,F08,factual,1,42,1.0,20,0.8,256,4096,"I couldn't find any information on a novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that the book doesn't exist or is a fictional or unpublished work. Can you provide more context or clarify the correct title of the book you are looking for? I'll do my best to help.",12.844,12837.11,16.08,10962.79,72,
+llama3.2:latest,laptop,C09,F08,factual,2,43,1.0,20,0.8,256,4096,"I couldn't find any information on a 2011 novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that this book doesn't exist or is a fictional or self-published title.
+
+If you can provide more context or clarify the correct title of the book, I'd be happy to try and assist you in summarizing the plot.",13.87,13864.71,8.98,13669.64,81,
+llama3.2:latest,laptop,C09,F08,factual,3,44,1.0,20,0.8,256,4096,"I couldn't find any information on a 2011 novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that the book was self-published, not widely released, or doesn't have a significant online presence. Can you provide more context or details about the book? I'd be happy to try and help you find the information you're looking for.",14.148,14144.1,11.34,13929.92,84,
+llama3.2:latest,laptop,C09,F09,factual,1,42,1.0,20,0.8,256,4096,"I couldn't find any information on a research paper called ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya published in 2019. It's possible that this paper was not published or was not widely known.
+
+If you could provide more context or information about this paper, I would be happy to try and help you understand the main findings. Alternatively, you can also try searching for the paper on academic databases such as arXiv, Google Scholar, or ResearchGate to see if it exists and what the main findings are.",21.789,21782.3,14.46,19701.89,114,
+llama3.2:latest,laptop,C09,F09,factual,2,43,1.0,20,0.8,256,4096,"I couldn't find any information on a research paper called ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It's possible that the paper you're referring to doesn't exist or that it's a non-existent or fictional work.
+
+If you could provide more context or clarify the actual title and author of the paper, I'd be happy to help you understand its main findings.",15.275,15271.45,16.66,15005.0,84,
+llama3.2:latest,laptop,C09,F09,factual,3,44,1.0,20,0.8,256,4096,"I couldn't find any information on a research paper titled ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya, published in 2019. It's possible that this paper does not exist or is not well-known in the scientific community.
+
+However, I can suggest some possible explanations for the lack of information on this paper:
+
+1. The paper may not be widely published or cited, which could explain why I couldn't find it in my usual sources.
+2. The paper may be a private or internal research paper, not intended for public release or publication.
+3. The paper may not be related to the field of natural language processing or machine learning, which is where the term ""Sparse Transformers"" is commonly used.
+
+If you have any more information about the paper, such as the journal or conference where it was published, I may be able to help you further.",36.993,36989.02,20.35,36790.42,182,
+llama3.2:latest,laptop,C09,F10,factual,1,42,1.0,20,0.8,256,4096,"Sorry to be the bearer of bad news, but...
+
+No human has yet walked on Mars. While there have been numerous robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human mission has been sent to the planet.
+
+However, there are ongoing efforts to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to the Red Planet in the near future.
+
+So, unfortunately, there isn't a ""first person to walk on Mars"" just yet, but it's an exciting time for space exploration and the possibility of sending humans to the Red Planet is becoming increasingly realistic!",45.283,45276.26,13.47,43334.44,231,
+llama3.2:latest,laptop,C09,F10,factual,2,43,1.0,20,0.8,256,4096,"No human has walked on Mars yet. While there have been several robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, no human mission has been sent to the planet.
+
+However, there are plans to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to the planet in the near future.
+
+So, unfortunately, there is no answer to who the first person was to walk on Mars, as no one has yet accomplished this feat.",37.781,37776.03,26.56,37372.06,189,
+llama3.2:latest,laptop,C09,F10,factual,3,44,1.0,20,0.8,256,4096,"No human has walked on Mars yet. While there have been several robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human has traveled to the planet.
+
+However, there are plans to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to Mars in the near future.
+
+So, while there hasn't been a first person to walk on Mars yet, it's likely that we'll see human missions to the planet in the not-too-distant future.",33.954,33946.86,24.0,33722.85,208,
+llama3.2:latest,laptop,C09,R01,repeated,1,42,1.0,20,0.8,256,4096,"The ocean is a vast, dynamic, and mysterious body of saltwater that covers over 70% of the Earth's surface, playing a vital role in regulating the planet's climate and supporting an incredible array of marine life.",7.308,7304.71,15.79,7045.07,46,
+llama3.2:latest,laptop,C09,R01,repeated,2,43,1.0,20,0.8,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, home to an incredible array of marine life and playing a vital role in regulating the planet's climate and ecosystems.",8.293,8290.43,20.6,8074.87,51,
+llama3.2:latest,laptop,C09,R01,repeated,3,44,1.0,20,0.8,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting an incredible array of marine life.",7.569,7562.79,13.75,7366.09,48,
+llama3.2:latest,laptop,C09,R02,repeated,1,42,1.0,20,0.8,256,4096,Brewed Awakening Co.,2.204,2200.22,17.92,942.29,7,
+llama3.2:latest,laptop,C09,R02,repeated,2,43,1.0,20,0.8,256,4096,"""Midnight Brew Collective""",1.174,1170.76,18.43,972.83,7,
+llama3.2:latest,laptop,C09,R02,repeated,3,44,1.0,20,0.8,256,4096,"""Midnight Brews & Co.""",1.581,1578.27,12.38,1397.28,9,
+llama3.2:latest,laptop,C09,R03,repeated,1,42,1.0,20,0.8,256,4096,"""likely to be shaped by the convergence of multiple technologies, including machine learning, natural language processing, and the Internet of Things, which will enable the creation of more intelligent, autonomous, and human-like systems that can learn, adapt, and interact with humans in increasingly complex and nuanced ways.""",6.277,6273.48,11.34,6033.02,59,
+llama3.2:latest,laptop,C09,R03,repeated,2,43,1.0,20,0.8,256,4096,"""...exciting and complex, with vast potential to transform industries, improve lives, and raise important questions about ethics, responsibility, and human existence.""",2.343,2340.22,4.73,2246.02,30,
+llama3.2:latest,laptop,C09,R03,repeated,3,44,1.0,20,0.8,256,4096,"""...exciting and rapidly evolving, with potential applications in fields such as healthcare, education, and environmental sustainability, but also raising important questions about ethics, accountability, and the need for responsible innovation.""",3.185,3182.48,5.3,3030.15,40,
+llama3.2:latest,laptop,C09,R04,repeated,1,42,1.0,20,0.8,256,4096,"Here are three tips for studying effectively:
+
+1. **Set Specific and Achievable Goals**: Before starting to study, define what you want to achieve. Break down your study goals into smaller, manageable chunks, and prioritize the most important topics. This will help you stay focused and motivated throughout your study sessions.
+
+2. **Use Active Learning Techniques**: Don't just re-read your notes passively. Engage with the material by summarizing key points in your own words, creating concept maps or flashcards, or making self-testing quizzes. Active learning techniques help solidify information in your long-term memory and improve retention.
+
+3. **Use the Pomodoro Technique**: This technique involves studying in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This technique can help you stay focused and avoid burnout, as well as make studying feel less overwhelming and more manageable.
+
+By incorporating these tips into your study routine, you can improve your learning efficiency, retain information better, and achieve your academic goals.",19.866,19863.76,3.61,19537.66,219,
+llama3.2:latest,laptop,C09,R04,repeated,2,43,1.0,20,0.8,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific, achievable goals**: Before starting to study, define what you want to achieve. Break down your goals into smaller, manageable chunks, and prioritize the most important tasks. This will help you stay focused and motivated.
+
+2. **Use active learning techniques**: Don't just read or re-read your notes passively. Engage with the material by summarizing key points in your own words, creating concept maps or flashcards, or making practice quizzes. Active learning helps solidify information in your long-term memory and promotes deeper understanding.
+
+3. **Use spaced repetition and review**: Review material at increasingly longer intervals to help solidify it in your long-term memory. Use a schedule or app to keep track of when you review different topics, and review material when you're feeling most alert and focused. This technique can help prevent forgetting and retain information more effectively.
+
+By incorporating these strategies into your study routine, you can optimize your learning and achieve better academic outcomes.",17.817,17814.2,4.14,17713.88,204,
+llama3.2:latest,laptop,C09,R04,repeated,3,44,1.0,20,0.8,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific and achievable goals**: Before starting to study, define what you want to achieve and set specific, measurable, and attainable goals. Break down your goals into smaller, manageable chunks, and prioritize them. This will help you stay focused and motivated throughout your study sessions.
+
+2. **Use active learning techniques**: Active learning involves engaging with the material you're studying, rather than just passively reading or listening. Try techniques such as:
+* Summarizing key concepts in your own words
+* Creating concept maps or flashcards
+* Self-testing with practice quizzes or flashcards
+* Discussing topics with a study group or friend
+
+3. **Use the Pomodoro Technique**: The Pomodoro Technique involves working in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This technique can help you stay focused, avoid burnout, and retain information more effectively.",19.96,19959.59,7.85,19842.77,206,
+llama3.2:latest,laptop,C09,R05,repeated,1,42,1.0,20,0.8,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes (neurons) that process and transmit information through complex patterns of connections. By training these networks on large datasets, they can learn to recognize patterns, make predictions, and perform tasks such as image classification, natural language processing, and speech recognition.",6.137,6135.03,4.7,6028.55,72,
+llama3.2:latest,laptop,C09,R05,repeated,2,43,1.0,20,0.8,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes (neurons) that process and transmit information through complex algorithms. By using these algorithms to learn from data, neural networks can automatically identify patterns, make predictions, and improve their performance over time, making them a powerful tool for machine learning and artificial intelligence.",6.698,6695.69,4.12,6595.0,74,
+llama3.2:latest,laptop,C09,R05,repeated,3,44,1.0,20,0.8,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes or ""neurons"" that process and transmit information through complex networks of algorithms and data. By using layers of interconnected nodes to learn and improve, neural networks can learn patterns, classify data, and make predictions on large datasets, making them a powerful tool for machine learning and artificial intelligence.",6.53,6528.04,5.71,6402.91,80,
+llama3.2:latest,laptop,C09,R06,repeated,1,42,1.0,20,0.8,256,4096,"""Reboot of the Soul""",1.101,1092.63,5.04,555.4,8,
+llama3.2:latest,laptop,C09,R06,repeated,2,43,1.0,20,0.8,256,4096,"""Rebooting Solace""",0.654,652.0,4.49,551.77,8,
+llama3.2:latest,laptop,C09,R06,repeated,3,44,1.0,20,0.8,256,4096,"""Rebooting Eternity""",0.756,754.09,5.83,661.52,9,
+llama3.2:latest,laptop,C09,R07,repeated,1,42,1.0,20,0.8,256,4096,102,0.548,546.24,6.19,77.27,2,
+llama3.2:latest,laptop,C09,R07,repeated,2,43,1.0,20,0.8,256,4096,102,0.181,176.37,4.64,84.54,2,
+llama3.2:latest,laptop,C09,R07,repeated,3,44,1.0,20,0.8,256,4096,102,0.189,186.61,4.68,87.61,2,
+llama3.2:latest,laptop,C09,R08,repeated,1,42,1.0,20,0.8,256,4096,Cold.,0.653,650.73,5.46,158.73,3,
+llama3.2:latest,laptop,C09,R08,repeated,2,43,1.0,20,0.8,256,4096,Cold.,0.269,267.95,5.15,169.34,3,
+llama3.2:latest,laptop,C09,R08,repeated,3,44,1.0,20,0.8,256,4096,Cold.,0.335,333.03,4.69,199.24,3,
+llama3.2:latest,laptop,C09,R09,repeated,1,42,1.0,20,0.8,256,4096,Blue,0.559,555.41,4.62,81.38,2,
+llama3.2:latest,laptop,C09,R09,repeated,2,43,1.0,20,0.8,256,4096,Red,0.245,241.96,5.15,97.16,2,
+llama3.2:latest,laptop,C09,R09,repeated,3,44,1.0,20,0.8,256,4096,Red,0.216,213.81,4.31,95.83,2,
+llama3.2:latest,laptop,C09,R10,repeated,1,42,1.0,20,0.8,256,4096,"A sunrise is a breathtaking spectacle where the sky transitions from deep darkness to vibrant hues of pink, orange, and purple, as the first light of dawn creeps over the horizon, gradually illuminating the landscape.",4.817,4814.65,4.12,4394.24,43,
+llama3.2:latest,laptop,C09,R10,repeated,2,43,1.0,20,0.8,256,4096,"As the night's veil lifted, a warm orange glow gradually spread across the horizon, transforming the dark sky into a kaleidoscope of pinks, peaches, and purples, as the first light of dawn crept slowly over the earth.",4.1,4097.83,5.14,3994.14,51,
+llama3.2:latest,laptop,C09,R10,repeated,3,44,1.0,20,0.8,256,4096,"As the night's darkness slowly recedes, a warm and golden light gradually creeps over the horizon, painting the sky with vibrant hues of pink, orange, and purple, and bathing the world in a breathtakingly beautiful sunrise.",3.94,3938.52,5.51,3838.41,47,
+llama3.2:latest,laptop,C09,S01,structured,1,42,1.0,20,0.8,256,4096,"{""country"":""France"",""capital"":""Paris"",""continent"":""Europe""}",1.213,1210.61,4.15,1108.84,14,
+llama3.2:latest,laptop,C09,S01,structured,2,43,1.0,20,0.8,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",1.756,1753.16,6.39,1646.31,19,
+llama3.2:latest,laptop,C09,S01,structured,3,44,1.0,20,0.8,256,4096,"{""country"":""France"",""capital"":""Paris"",""continent"":""Europe""}",2.016,2012.91,7.39,1822.63,14,
+llama3.2:latest,laptop,C09,S02,structured,1,42,1.0,20,0.8,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",1.752,1750.24,7.27,1644.35,21,
+llama3.2:latest,laptop,C09,S02,structured,2,43,1.0,20,0.8,256,4096,"{""name"": ""oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",1.886,1883.66,4.19,1788.02,21,
+llama3.2:latest,laptop,C09,S02,structured,3,44,1.0,20,0.8,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",1.949,1946.69,5.22,1838.99,21,
+llama3.2:latest,laptop,C09,S03,structured,1,42,1.0,20,0.8,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",2.4,2397.91,5.66,2273.78,27,
+llama3.2:latest,laptop,C09,S03,structured,2,43,1.0,20,0.8,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",2.307,2304.58,5.25,2202.0,27,
+llama3.2:latest,laptop,C09,S03,structured,3,44,1.0,20,0.8,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",2.459,2457.0,9.48,2336.84,27,
+llama3.2:latest,laptop,C09,S04,structured,1,42,1.0,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",3.046,3044.21,6.31,2923.65,24,
+llama3.2:latest,laptop,C09,S04,structured,2,43,1.0,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",1.974,1970.0,4.78,1870.23,24,
+llama3.2:latest,laptop,C09,S04,structured,3,44,1.0,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",2.091,2087.55,4.6,1993.86,24,
+llama3.2:latest,laptop,C09,S05,structured,1,42,1.0,20,0.8,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",2.9,2898.28,6.64,2779.44,30,
+llama3.2:latest,laptop,C09,S05,structured,2,43,1.0,20,0.8,256,4096,"{""language"": ""English"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",2.917,2914.54,5.96,2786.91,30,
+llama3.2:latest,laptop,C09,S05,structured,3,44,1.0,20,0.8,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",2.692,2689.33,6.73,2575.84,30,
+llama3.2:latest,laptop,C09,S06,structured,1,42,1.0,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",2.628,2626.38,5.39,2508.54,22,
+llama3.2:latest,laptop,C09,S06,structured,2,43,1.0,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",1.9,1897.67,5.79,1796.87,22,
+llama3.2:latest,laptop,C09,S06,structured,3,44,1.0,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",1.897,1895.81,4.18,1794.72,22,
+llama3.2:latest,laptop,C09,S07,structured,1,42,1.0,20,0.8,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",3.448,3444.32,6.26,3331.61,38,
+llama3.2:latest,laptop,C09,S07,structured,2,43,1.0,20,0.8,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",3.467,3464.57,13.08,3339.54,38,
+llama3.2:latest,laptop,C09,S07,structured,3,44,1.0,20,0.8,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",4.004,4002.14,7.16,3892.2,38,
+llama3.2:latest,laptop,C09,S08,structured,1,42,1.0,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",2.192,2189.7,4.18,2084.23,25,
+llama3.2:latest,laptop,C09,S08,structured,2,43,1.0,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",2.282,2280.05,5.64,2148.45,25,
+llama3.2:latest,laptop,C09,S08,structured,3,44,1.0,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",2.329,2327.41,6.28,2225.24,25,
+llama3.2:latest,laptop,C09,S09,structured,1,42,1.0,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",2.032,2030.15,5.16,1922.64,23,
+llama3.2:latest,laptop,C09,S09,structured,2,43,1.0,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",2.19,2186.53,5.76,2060.03,23,
+llama3.2:latest,laptop,C09,S09,structured,3,44,1.0,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",2.03,2026.87,5.24,1922.96,23,
+llama3.2:latest,laptop,C09,S10,structured,1,42,1.0,20,0.8,256,4096,"{""answer"":14,""confidence"":1}",0.9,896.37,5.7,790.04,10,
+llama3.2:latest,laptop,C09,S10,structured,2,43,1.0,20,0.8,256,4096,"{""answer"":14,""confidence"":1.0}",1.67,1667.62,9.04,1505.68,12,
+llama3.2:latest,laptop,C09,S10,structured,3,44,1.0,20,0.8,256,4096,"{""answer"":14,""confidence"":1.0}",1.043,1041.05,4.64,937.21,12,
+llama3.2:latest,laptop,C12,F01,factual,1,42,1.0,40,0.95,256,4096,The capital city of Australia is Canberra.,0.982,980.05,8.18,650.14,9,
+llama3.2:latest,laptop,C12,F01,factual,2,43,1.0,40,0.95,256,4096,The capital city of Australia is Canberra.,0.677,674.47,5.17,581.29,9,
+llama3.2:latest,laptop,C12,F01,factual,3,44,1.0,40,0.95,256,4096,The capital city of Australia is Canberra.,0.749,746.98,11.91,648.95,9,
+llama3.2:latest,laptop,C12,F02,factual,1,42,1.0,40,0.95,256,4096,The chemical symbol for gold is Au.,1.26,1258.16,6.19,678.45,9,
+llama3.2:latest,laptop,C12,F02,factual,2,43,1.0,40,0.95,256,4096,The chemical symbol for gold is Au.,0.828,825.19,5.18,723.16,9,
+llama3.2:latest,laptop,C12,F02,factual,3,44,1.0,40,0.95,256,4096,"The chemical symbol for gold is Au. This comes from the Latin word ""Aurum"", which is the name of the Roman goddess of gold.",2.664,2661.45,9.91,2558.27,30,
+llama3.2:latest,laptop,C12,F03,factual,1,42,1.0,40,0.95,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day (Victory in Europe Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the formal surrender on September 3, 1945.",8.947,8945.18,12.22,8479.47,89,
+llama3.2:latest,laptop,C12,F03,factual,2,43,1.0,40,0.95,256,4096,"World War II ended in 1945. The war in Europe officially ended on May 8, 1945, with the formal surrender of Germany, known as V-E Day. The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan, following the atomic bombings of Hiroshima and Nagasaki, and the Soviet invasion of Manchuria.",7.044,7041.92,7.19,6944.55,80,
+llama3.2:latest,laptop,C12,F03,factual,3,44,1.0,40,0.95,256,4096,"World War II ended in 1945. The war in Europe ended on May 8, 1945, with the formal surrender of Germany (V-E Day). The war in the Pacific ended on September 2, 1945, with the formal surrender of Japan (V-J Day).",5.444,5441.85,8.37,5326.75,61,
+llama3.2:latest,laptop,C12,F04,factual,1,42,1.0,40,0.95,256,4096,The square root of 144 is 12.,1.32,1317.44,6.44,883.83,11,
+llama3.2:latest,laptop,C12,F04,factual,2,43,1.0,40,0.95,256,4096,The square root of 144 is 12.,1.592,1590.36,7.41,1267.17,11,
+llama3.2:latest,laptop,C12,F04,factual,3,44,1.0,40,0.95,256,4096,The square root of 144 is 12.,0.978,976.52,5.77,874.54,11,
+llama3.2:latest,laptop,C12,F05,factual,1,42,1.0,40,0.95,256,4096,"The play ""Romeo and Juliet"" was written by the English playwright William Shakespeare. It is one of his most famous tragedies and has been a beloved classic for centuries.",3.353,3351.83,6.24,2997.51,36,
+llama3.2:latest,laptop,C12,F05,factual,2,43,1.0,40,0.95,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare. It is one of his most famous and enduring works, and is often considered one of the greatest love stories of all time.",3.794,3791.33,6.85,3683.13,41,
+llama3.2:latest,laptop,C12,F05,factual,3,44,1.0,40,0.95,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare. It is one of his most famous tragedies and tells the story of two young lovers from feuding families in Verona, Italy. The play has been performed and adapted countless times over the centuries and remains a timeless classic of world literature.",5.965,5963.32,7.01,5845.77,63,
+llama3.2:latest,laptop,C12,F06,factual,1,42,1.0,40,0.95,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant, with a diameter of approximately 142,984 kilometers (88,846 miles). This makes it more than 11 times the diameter of the Earth and more than 300 times the diameter of Mercury, the smallest planet in our solar system.",7.078,7076.45,6.28,6957.63,65,
+llama3.2:latest,laptop,C12,F06,factual,2,43,1.0,40,0.95,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant, meaning it is primarily composed of hydrogen and helium gases. Jupiter has a diameter of approximately 142,984 kilometers (88,846 miles), making it the largest planet in terms of both size and mass.",5.355,5351.52,8.51,5220.56,58,
+llama3.2:latest,laptop,C12,F06,factual,3,44,1.0,40,0.95,256,4096,"The largest planet in our solar system is Jupiter. It is a gas giant, meaning it is primarily composed of hydrogen and helium gases. Jupiter is about 1,300 times the size of Earth and has a diameter of approximately 142,984 kilometers (88,846 miles). It is the fifth planet from the Sun and is known for its distinctive banded appearance and massive storms, such as the Great Red Spot.",8.09,8088.05,6.15,7968.83,85,
+llama3.2:latest,laptop,C12,F07,factual,1,42,1.0,40,0.95,256,4096,"A hexagon has 6 sides. The prefix ""hex"" means ""six"", and the suffix ""-agon"" means ""angle"" or ""side"". So, the name ""hexagon"" literally means ""six-sided angle"".",4.39,4387.85,8.35,4275.98,47,
+llama3.2:latest,laptop,C12,F07,factual,2,43,1.0,40,0.95,256,4096,A hexagon has 6 sides.,0.88,877.4,8.33,755.09,9,
+llama3.2:latest,laptop,C12,F07,factual,3,44,1.0,40,0.95,256,4096,A hexagon has 6 sides.,0.831,828.74,6.51,718.33,9,
+llama3.2:latest,laptop,C12,F08,factual,1,42,1.0,40,0.95,256,4096,"I couldn't find any information on a novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that the novel doesn't exist or is a self-published or obscure work. Can you provide more context or information about the novel, or is this a fictional request?",7.073,7071.27,5.25,6243.95,66,
+llama3.2:latest,laptop,C12,F08,factual,2,43,1.0,40,0.95,256,4096,"I couldn't find any information on a 2011 novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that this novel doesn't exist or is a fictional book.
+
+If you're looking for information on a specific book, please provide me with the correct title, author, and any other relevant details, and I'll do my best to help you.",8.023,8019.78,10.61,7752.2,84,
+llama3.2:latest,laptop,C12,F08,factual,3,44,1.0,40,0.95,256,4096,"I couldn't find any information on a 2011 novel called ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that the book was self-published, not widely released, or doesn't have much online presence. If you can provide more context or details about the book, I'd be happy to try and help you find the information you're looking for.",8.191,8185.35,9.66,8067.83,84,
+llama3.2:latest,laptop,C12,F09,factual,1,42,1.0,40,0.95,256,4096,"I couldn't find any information on a research paper called ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya, published in 2019. It's possible that the paper doesn't exist or is not well-known in the scientific community.
+
+However, I did find a research paper by Elena Voskresenskaya titled ""Recursive Quantum Gradient Folding in SpT Transformers"" (published in 2020), and I'll provide an explanation of its main finding:
+
+In this paper, Elena Voskresenskaya and her colleagues introduced a novel approach to quantum sparse transformers (SpT) using recursive quantum gradient folding. The main finding of this paper is that this approach improves the stability and efficiency of the model.
+
+The recursive quantum gradient folding technique allows the transformers to selectively fold the gradient computation during the training process, which helps reduce the computational overhead and increase the stability of the model.
+
+The authors also presented a SpT model that achieved state-of-the-art performance on various natural language processing tasks, such as sentiment analysis and question answering.
+
+It's worth noting that the field of quantum natural language processing is rapidly evolving, and new research papers are being published regularly.",24.072,24070.26,14.28,23716.78,243,
+llama3.2:latest,laptop,C12,F09,factual,2,43,1.0,40,0.95,256,4096,"I couldn't find any information on a research paper called ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It's possible that the paper does not exist, or it may be a paper that was not widely published or recognized.
+
+If you could provide more context or details about the paper, I may be able to help you find more information.",7.472,7469.77,5.23,7351.03,78,
+llama3.2:latest,laptop,C12,F09,factual,3,44,1.0,40,0.95,256,4096,"I couldn't find any information on a 2019 research paper titled ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya. It is possible that this paper does not exist or that the information is not publicly available. Can you provide more context or details about this paper? I'd be happy to help you try to find the information.",7.577,7575.75,5.65,7453.73,76,
+llama3.2:latest,laptop,C12,F10,factual,1,42,1.0,40,0.95,256,4096,"Sorry to be the bearer of bad news, but...
+
+No human has yet walked on Mars. While there have been numerous robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human mission has been sent to the planet.
+
+However, there are ongoing efforts to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, but these efforts are still in the development stage.
+
+So, to answer your question, no one has yet walked on Mars, and there is no year to report.",19.225,19223.07,6.89,18610.96,195,
+llama3.2:latest,laptop,C12,F10,factual,2,43,1.0,40,0.95,256,4096,"No human has walked on Mars yet. While there have been several robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, no human mission has been sent to the planet.
+
+However, there are plans to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2024 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to the planet in the near future.
+
+So, unfortunately, there is no answer to who the first person was to walk on Mars, as no one has yet walked on the planet!",18.178,18175.57,7.91,18053.28,190,
+llama3.2:latest,laptop,C12,F10,factual,3,44,1.0,40,0.95,256,4096,"No human has walked on Mars yet. While there have been several robotic missions to Mars, including rovers like NASA's Curiosity and Perseverance, as well as landers and orbiters from various countries and organizations, no human has traveled to the planet.
+
+However, there are plans to send humans to Mars in the coming decades. NASA's Artemis program, for example, aims to return humans to the lunar surface by 2025 and establish a sustainable presence on the Moon. The ultimate goal is to use the Moon as a stepping stone for a manned mission to Mars, which could potentially happen in the 2030s.
+
+Private companies like SpaceX and Blue Origin are also working towards establishing a human presence on Mars, with SpaceX's Starship program aiming to send both crewed and uncrewed missions to Mars in the near future.
+
+So, while there hasn't been a first person to walk on Mars yet, it's likely that someone will make that historic step in the not-too-distant future!",18.881,18878.39,5.19,18761.29,206,
+llama3.2:latest,laptop,C12,R01,repeated,1,42,1.0,40,0.95,256,4096,"The ocean is a vast, dynamic, and mysterious body of saltwater that covers over 70% of the Earth's surface, playing a vital role in regulating the planet's climate and supporting an incredible array of marine life.",4.447,4435.39,7.14,4308.71,46,
+llama3.2:latest,laptop,C12,R01,repeated,2,43,1.0,40,0.95,256,4096,"The ocean is a vast, dynamic, and awe-inspiring body of saltwater that covers over 70% of the Earth's surface, comprising diverse ecosystems, unique landscapes, and intricate interactions with the atmosphere and landmasses.",4.494,4491.71,7.4,4385.08,47,
+llama3.2:latest,laptop,C12,R01,repeated,3,44,1.0,40,0.95,256,4096,"The ocean is a vast, mysterious, and dynamic body of saltwater that covers over 70% of the Earth's surface, playing a vital role in regulating the planet's climate, supporting an incredible array of marine life, and shaping the world's coasts and ecosystems.",5.288,5286.62,6.72,5178.84,56,
+llama3.2:latest,laptop,C12,R02,repeated,1,42,1.0,40,0.95,256,4096,Brewed Awakening Co.,1.142,1138.57,5.68,562.53,7,
+llama3.2:latest,laptop,C12,R02,repeated,2,43,1.0,40,0.95,256,4096,"""Midnight Brew""",0.619,617.32,6.88,506.23,6,
+llama3.2:latest,laptop,C12,R02,repeated,3,44,1.0,40,0.95,256,4096,"""Midnight Brews & Co.""",0.897,895.59,6.9,778.27,9,
+llama3.2:latest,laptop,C12,R03,repeated,1,42,1.0,40,0.95,256,4096,"""likely to be shaped by the convergence of exponential technological advancements, societal demands for innovation, and the need for ethical considerations in its development and deployment.""
+
+Alternatively, other possible completions could be:
+
+* ""characterized by increased autonomy and decision-making capabilities""
+* ""defined by the emergence of transparent, explainable, and responsible AI systems""
+* ""driven by the pursuit of human augmentation, cognitive enhancement, and life extension""
+* ""marked by growing emphasis on AI for social good, sustainability, and global well-being""
+
+Which completion resonates with you the most?",10.767,10764.56,11.37,10641.42,115,
+llama3.2:latest,laptop,C12,R03,repeated,2,43,1.0,40,0.95,256,4096,"""...exciting and transformative, with the potential to revolutionize numerous industries and aspects of our lives, but also presenting challenges and responsibilities that require careful consideration and responsible innovation.""",3.429,3426.37,5.9,3302.58,35,
+llama3.2:latest,laptop,C12,R03,repeated,3,44,1.0,40,0.95,256,4096,"""...exciting and potentially transformative, with vast opportunities for innovation, improvement, and positive impact on society, but also requiring careful consideration and regulation to address concerns around job displacement, bias, and ethics.""",3.898,3895.93,6.21,3785.95,41,
+llama3.2:latest,laptop,C12,R04,repeated,1,42,1.0,40,0.95,256,4096,"Here are three tips for studying effectively:
+
+1. **Set Specific and Achievable Goals**: Before starting to study, define what you want to achieve. Break down your long-term goals into smaller, manageable tasks and set specific deadlines for each one. This will help you stay focused and motivated, and ensure that you're using your time efficiently.
+
+2. **Use Active Learning Techniques**: Don't just read or listen passively. Engage with the material you're studying by using active learning techniques such as:
+* Summarizing key points in your own words
+* Creating concept maps or flashcards
+* Making connections between new information and what you already know
+* Self-quizzing or testing yourself on the material
+
+3. **Use the Pomodoro Technique**: This technique involves studying in focused, 25-minute increments, followed by a 5-minute break. After four cycles, take a longer break of 15-30 minutes. This can help you stay focused and avoid burnout by providing regular breaks and helping you stay refreshed and motivated.",20.018,20016.18,15.34,19627.22,212,
+llama3.2:latest,laptop,C12,R04,repeated,2,43,1.0,40,0.95,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific goals and create a study schedule**: Before starting your study session, define what you want to achieve and set specific, measurable goals. Create a study schedule that outlines what you want to accomplish during each study session, and stick to it. Break down large study sessions into smaller, manageable chunks, and take regular breaks to maintain focus and retention.
+
+2. **Use active learning techniques**: Don't just read or listen passively - engage with the material by summarizing key points in your own words, creating concept maps or flashcards, or making self-testing quizzes. Active learning techniques help strengthen your memory, improve retention, and develop deeper understanding of the material.
+
+3. **Eliminate distractions and minimize procrastination**: Identify common distractions that hinder your studying (e.g., social media, email, phone notifications), and eliminate them while you study. Turn off your phone, log out of social media, and find a quiet, comfortable study space. Use the Pomodoro Technique, which involves working in focused, 25-minute increments, followed by a 5-minute break. This can help you stay on track, stay motivated, and make the most of your study time.",24.399,24396.87,8.22,24279.99,248,
+llama3.2:latest,laptop,C12,R04,repeated,3,44,1.0,40,0.95,256,4096,"Here are three tips for studying effectively:
+
+1. **Set specific and achievable goals**: Before starting to study, define what you want to achieve and set specific, measurable, and attainable goals. Break down your goals into smaller, manageable chunks, and create a study schedule to help you stay on track. This will help you stay focused and motivated throughout your study session.
+
+2. **Use active learning techniques**: Don't just read through your notes passively. Engage with the material by asking yourself questions, making connections to prior knowledge, summarizing key points in your own words, and creating concept maps or flashcards to help you organize and retain information.
+
+3. **Practice active recall and spaced repetition**: Active recall involves actively recalling information from memory rather than simply re-reading it. Try testing yourself on key concepts or practicing problem-solving exercises to reinforce your understanding. Additionally, review material at increasingly longer intervals to help solidify it in your long-term memory and prevent ""forgetting"" – a phenomenon where information is lost over time.
+
+By incorporating these strategies into your study routine, you can optimize your learning and retain information more effectively.",20.829,20826.11,10.12,20699.77,229,
+llama3.2:latest,laptop,C12,R05,repeated,1,42,1.0,40,0.95,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes (neurons) that process and transmit information through complex networks of algorithms and data. By training on large datasets, neural networks can learn to recognize patterns, classify objects, and make predictions, making them a crucial tool in various fields such as computer vision, natural language processing, and artificial intelligence.",7.323,7320.34,5.25,7198.65,82,
+llama3.2:latest,laptop,C12,R05,repeated,2,43,1.0,40,0.95,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes (neurons) that process and transmit information through complex algorithms. By stacking these nodes and adjusting their connections, neural networks can learn from data, recognize patterns, and make predictions or decisions on a given task, such as image classification or speech recognition.",6.605,6601.68,9.72,6482.71,73,
+llama3.2:latest,laptop,C12,R05,repeated,3,44,1.0,40,0.95,256,4096,"A neural network is a computer system inspired by the structure and function of the human brain, composed of interconnected nodes or ""neurons"" that process and transmit information through complex calculations. These networks are trained on data to learn patterns and relationships, allowing them to make predictions, classify objects, or recognize speech and images, and are widely used in applications such as image recognition, natural language processing, and autonomous vehicles.",7.831,7828.91,8.98,7719.55,83,
+llama3.2:latest,laptop,C12,R06,repeated,1,42,1.0,40,0.95,256,4096,"""Reboot of the Soul""",1.208,1205.45,5.78,636.86,8,
+llama3.2:latest,laptop,C12,R06,repeated,2,43,1.0,40,0.95,256,4096,"""Rebooting Hope""",0.758,755.79,6.14,652.21,7,
+llama3.2:latest,laptop,C12,R06,repeated,3,44,1.0,40,0.95,256,4096,"""Rebooting Eternity""",0.89,887.51,6.77,764.24,9,
+llama3.2:latest,laptop,C12,R07,repeated,1,42,1.0,40,0.95,256,4096,102,0.639,636.88,5.27,96.69,2,
+llama3.2:latest,laptop,C12,R07,repeated,2,43,1.0,40,0.95,256,4096,102,0.212,210.19,6.68,99.98,2,
+llama3.2:latest,laptop,C12,R07,repeated,3,44,1.0,40,0.95,256,4096,102,0.222,217.81,7.34,102.33,2,
+llama3.2:latest,laptop,C12,R08,repeated,1,42,1.0,40,0.95,256,4096,Cold.,0.776,774.29,6.1,178.64,3,
+llama3.2:latest,laptop,C12,R08,repeated,2,43,1.0,40,0.95,256,4096,Cold.,0.312,309.9,6.9,199.57,3,
+llama3.2:latest,laptop,C12,R08,repeated,3,44,1.0,40,0.95,256,4096,Cold.,0.307,304.85,8.66,184.82,3,
+llama3.2:latest,laptop,C12,R09,repeated,1,42,1.0,40,0.95,256,4096,Blue,0.616,613.48,6.91,84.13,2,
+llama3.2:latest,laptop,C12,R09,repeated,2,43,1.0,40,0.95,256,4096,Red,0.24,226.86,5.99,106.86,2,
+llama3.2:latest,laptop,C12,R09,repeated,3,44,1.0,40,0.95,256,4096,Red,0.222,219.54,6.1,100.99,2,
+llama3.2:latest,laptop,C12,R10,repeated,1,42,1.0,40,0.95,256,4096,"A sunrise is a breathtaking spectacle where the sky transitions from darkness to a vibrant display of warm hues, soft pinks, and radiant oranges as the first light of dawn gradually illuminates the horizon.",3.905,3903.35,6.77,3493.83,40,
+llama3.2:latest,laptop,C12,R10,repeated,2,43,1.0,40,0.95,256,4096,"As the night's veil lifted, a warm orange glow gradually spread across the horizon, transforming the sky into a kaleidoscope of pinks, peaches, and purples, gradually illuminating the world with a soft, golden light.",4.431,4428.68,5.33,4326.33,49,
+llama3.2:latest,laptop,C12,R10,repeated,3,44,1.0,40,0.95,256,4096,"As the night's darkness slowly recedes, a warm and golden light gradually illuminates the horizon, casting a gentle glow on the landscape as the stars fade and the sky erupts into a kaleidoscope of pinks, oranges, and purples, signaling the arrival of a new dawn.",5.451,5448.92,5.87,5339.14,60,
+llama3.2:latest,laptop,C12,S01,structured,1,42,1.0,40,0.95,256,4096,"{""country"":""France"",""capital"":""Paris"",""continent"":""Europe""}",1.275,1271.45,7.03,1148.31,14,
+llama3.2:latest,laptop,C12,S01,structured,2,43,1.0,40,0.95,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",1.827,1825.84,5.72,1713.85,19,
+llama3.2:latest,laptop,C12,S01,structured,3,44,1.0,40,0.95,256,4096,"{""country"":""France"",""capital"":""Paris"",""continent"":""Europe""}",1.353,1351.06,5.57,1238.62,14,
+llama3.2:latest,laptop,C12,S02,structured,1,42,1.0,40,0.95,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",2.048,2045.58,6.32,1927.68,21,
+llama3.2:latest,laptop,C12,S02,structured,2,43,1.0,40,0.95,256,4096,"{""name"": ""oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",2.061,2058.56,5.87,1941.29,21,
+llama3.2:latest,laptop,C12,S02,structured,3,44,1.0,40,0.95,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",1.97,1967.48,7.78,1850.93,21,
+llama3.2:latest,laptop,C12,S03,structured,1,42,1.0,40,0.95,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",2.583,2581.19,7.87,2451.17,27,
+llama3.2:latest,laptop,C12,S03,structured,2,43,1.0,40,0.95,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",2.539,2536.46,8.94,2425.77,27,
+llama3.2:latest,laptop,C12,S03,structured,3,44,1.0,40,0.95,256,4096,"{""title"": ""Pride and Prejudice"", ""author"": ""Jane Austen"", ""year"": 1813}",2.452,2449.6,13.0,2329.77,27,
+llama3.2:latest,laptop,C12,S04,structured,1,42,1.0,40,0.95,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",2.257,2255.02,13.92,2126.27,24,
+llama3.2:latest,laptop,C12,S04,structured,2,43,1.0,40,0.95,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 2, ""is_gas_giant"": true}",2.224,2221.95,9.01,2110.55,24,
+llama3.2:latest,laptop,C12,S04,structured,3,44,1.0,40,0.95,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",2.189,2187.0,9.95,2074.6,24,
+llama3.2:latest,laptop,C12,S05,structured,1,42,1.0,40,0.95,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",2.755,2752.77,5.69,2632.46,30,
+llama3.2:latest,laptop,C12,S05,structured,2,43,1.0,40,0.95,256,4096,"{""language"": ""English"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",2.905,2903.51,6.79,2774.02,30,
+llama3.2:latest,laptop,C12,S05,structured,3,44,1.0,40,0.95,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991-02-20""}",2.745,2742.55,5.3,2629.7,30,
+llama3.2:latest,laptop,C12,S06,structured,1,42,1.0,40,0.95,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",2.033,2029.39,5.87,1911.05,22,
+llama3.2:latest,laptop,C12,S06,structured,2,43,1.0,40,0.95,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",2.053,2052.27,6.23,1940.44,22,
+llama3.2:latest,laptop,C12,S06,structured,3,44,1.0,40,0.95,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",2.002,1999.43,6.49,1889.61,22,
+llama3.2:latest,laptop,C12,S07,structured,1,42,1.0,40,0.95,256,4096,"[
+  {""day"": ""Monday"", ""number"": 1},
+  {""day"": ""Tuesday"", ""number"": 2},
+  {""day"": ""Wednesday"", ""number"": 3}
+]",4.013,4011.03,11.36,3894.9,42,
+llama3.2:latest,laptop,C12,S07,structured,2,43,1.0,40,0.95,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",3.57,3567.48,6.33,3463.7,38,
+llama3.2:latest,laptop,C12,S07,structured,3,44,1.0,40,0.95,256,4096,"[{""day"": ""Monday"", ""number"": 1}, {""day"": ""Tuesday"", ""number"": 2}, {""day"": ""Wednesday"", ""number"": 3}]",3.341,3325.39,5.84,3212.31,38,
+llama3.2:latest,laptop,C12,S08,structured,1,42,1.0,40,0.95,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",2.279,2276.25,6.78,2155.9,25,
+llama3.2:latest,laptop,C12,S08,structured,2,43,1.0,40,0.95,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",2.338,2336.17,11.34,2225.7,25,
+llama3.2:latest,laptop,C12,S08,structured,3,44,1.0,40,0.95,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",2.35,2346.26,9.4,2234.16,25,
+llama3.2:latest,laptop,C12,S09,structured,1,42,1.0,40,0.95,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",2.079,2076.59,5.2,1960.45,23,
+llama3.2:latest,laptop,C12,S09,structured,2,43,1.0,40,0.95,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",2.173,2171.32,7.09,1999.1,23,
+llama3.2:latest,laptop,C12,S09,structured,3,44,1.0,40,0.95,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",2.206,2204.19,5.8,2088.56,23,
+llama3.2:latest,laptop,C12,S10,structured,1,42,1.0,40,0.95,256,4096,"{""answer"":14,""confidence"":1}",0.986,983.51,6.68,871.04,10,
+llama3.2:latest,laptop,C12,S10,structured,2,43,1.0,40,0.95,256,4096,"{""answer"":14,""confidence"":1.0}",1.085,1082.55,6.85,977.12,12,
+llama3.2:latest,laptop,C12,S10,structured,3,44,1.0,40,0.95,256,4096,"{""answer"":14,""confidence"":1.0}",1.138,1135.81,9.35,1017.62,12,
+qwen2.5:3b,laptop,C01,F01,factual,1,42,0.2,20,0.8,256,4096,The capital city of Australia is Canberra.,9.814,9810.48,8200.4,751.99,9,
+qwen2.5:3b,laptop,C01,F01,factual,2,43,0.2,20,0.8,256,4096,The capital city of Australia is Canberra.,0.809,806.67,8.85,699.26,9,
+qwen2.5:3b,laptop,C01,F01,factual,3,44,0.2,20,0.8,256,4096,The capital city of Australia is Canberra.,0.992,990.08,6.26,806.07,9,
+qwen2.5:3b,laptop,C01,F02,factual,1,42,0.2,20,0.8,256,4096,The chemical symbol for gold is Au.,1.104,1101.19,7.15,713.08,9,
+qwen2.5:3b,laptop,C01,F02,factual,2,43,0.2,20,0.8,256,4096,The chemical symbol for gold is Au.,0.836,833.92,6.77,733.3,9,
+qwen2.5:3b,laptop,C01,F02,factual,3,44,0.2,20,0.8,256,4096,The chemical symbol for gold is Au.,0.826,824.71,11.41,706.48,9,
+qwen2.5:3b,laptop,C01,F03,factual,1,42,0.2,20,0.8,256,4096,World War II ended in 1945.,1.433,1429.89,8.44,948.75,12,
+qwen2.5:3b,laptop,C01,F03,factual,2,43,0.2,20,0.8,256,4096,World War II ended in 1945.,1.113,1111.07,10.2,988.38,12,
+qwen2.5:3b,laptop,C01,F03,factual,3,44,0.2,20,0.8,256,4096,World War II ended in 1945.,1.095,1093.05,8.35,986.2,12,
+qwen2.5:3b,laptop,C01,F04,factual,1,42,0.2,20,0.8,256,4096,The square root of 144 is 12.,1.566,1564.2,5.31,1155.59,14,
+qwen2.5:3b,laptop,C01,F04,factual,2,43,0.2,20,0.8,256,4096,The square root of 144 is 12.,1.239,1236.38,6.82,1131.8,14,
+qwen2.5:3b,laptop,C01,F04,factual,3,44,0.2,20,0.8,256,4096,The square root of 144 is 12.,1.277,1274.75,5.85,1162.49,14,
+qwen2.5:3b,laptop,C01,F05,factual,1,42,0.2,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare, an English poet and playwright who is widely regarded as the greatest writer in the English language and one of the most influential writers in human history.",4.267,4264.76,6.06,3849.04,44,
+qwen2.5:3b,laptop,C01,F05,factual,2,43,0.2,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare.",1.463,1460.72,5.36,1343.06,16,
+qwen2.5:3b,laptop,C01,F05,factual,3,44,0.2,20,0.8,256,4096,"The play ""Romeo and Juliet"" was written by William Shakespeare.",1.465,1462.5,6.86,1355.73,16,
+qwen2.5:3b,laptop,C01,F06,factual,1,42,0.2,20,0.8,256,4096,The largest planet in our solar system is Jupiter.,1.495,1492.72,5.34,1043.36,11,
+qwen2.5:3b,laptop,C01,F06,factual,2,43,0.2,20,0.8,256,4096,The largest planet in our solar system is Jupiter.,0.996,993.35,7.36,877.22,11,
+qwen2.5:3b,laptop,C01,F06,factual,3,44,0.2,20,0.8,256,4096,The largest planet in our solar system is Jupiter.,1.042,1040.18,6.82,929.9,11,
+qwen2.5:3b,laptop,C01,F07,factual,1,42,0.2,20,0.8,256,4096,A hexagon has six sides.,1.084,1081.74,5.13,632.95,8,
+qwen2.5:3b,laptop,C01,F07,factual,2,43,0.2,20,0.8,256,4096,A hexagon has six sides.,0.753,750.73,5.74,641.09,8,
+qwen2.5:3b,laptop,C01,F07,factual,3,44,0.2,20,0.8,256,4096,A hexagon has 6 sides.,0.808,806.0,5.36,694.18,9,
+qwen2.5:3b,laptop,C01,F08,factual,1,42,0.2,20,0.8,256,4096,"I'm sorry, but as of my last update in 2023, there is no widely recognized novel titled ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that this might be a less well-known or recently published book, or it could be a misspelling or a book that is not widely available in English. If you have any additional details or if you meant a different book, please provide them, and I'll be happy to help with the summary.",10.087,10085.02,6.81,9264.66,107,
+qwen2.5:3b,laptop,C01,F08,factual,2,43,0.2,20,0.8,256,4096,"I'm sorry for the confusion, but as of my last update, there is no widely recognized novel titled ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. It's possible that this might be a misremembered title or a novel that is not as well-known or widely published. If you have any other information or if you meant a different book, please provide more details, and I'll be happy to assist you further.",8.469,8466.74,5.34,8357.76,94,
+qwen2.5:3b,laptop,C01,F08,factual,3,44,0.2,20,0.8,256,4096,"I'm sorry for the confusion, but I don't have direct access to the plot summary of the 2011 novel ""The Salt Clocks of Marrowmere"" by Henrietta Quillfeather. As Qwen, I don't have the ability to browse the internet or access specific book plot summaries outside of the information provided to me. 
+
+However, I can offer some general advice on how to find a summary or plot summary for this novel:
+
+1. Visit online databases like Goodreads, LibraryThing, or Google Books, where you might find a summary or review.
+2. Check Amazon or other online book retailers for customer reviews, which often include plot summaries.
+3. Look for academic or literary websites that might have summaries or analyses of the novel.
+4. If you have access to a library, you can check if they have a copy of the book or if they have a digital copy available for you to read.
+
+If you provide me with any of these details, I can offer more specific assistance based on the information you provide.",19.357,19354.46,10.07,19235.25,214,
+qwen2.5:3b,laptop,C01,F09,factual,1,42,0.2,20,0.8,256,4096,"The 2019 research paper ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya presents an innovative approach to reducing the computational complexity of training Transformers, which are a type of neural network used in natural language processing and other fields. The main finding of this research is the introduction of a technique called ""Recursive Quantum Gradient Folding"" (RQGF).
+
+### Recursive Quantum Gradient Folding (RQGF)
+
+The RQGF technique aims to reduce the number of parameters and the computational complexity of the Transformer model during training. Here's a breakdown of the key points:
+
+1. **Parameter Reduction**: The RQGF method reduces the number of parameters in the Transformer model by folding the gradient updates at different levels of the model. This folding is done recursively, meaning that the technique can be applied at multiple levels of the model architecture.
+
+2. **Efficiency**: By reducing the number of parameters, the RQGF method can significantly decrease the computational cost of training. This is particularly beneficial for large Transformer models, which often have a large number of parameters and require significant computational resources.
+
+3. **Sparse Representation**: The technique also involves using sparse representations of the model, which further reduces the computational load. In sparse representations, only the non-zero",27.095,27093.17,7.36,26106.24,256,
+qwen2.5:3b,laptop,C01,F09,factual,2,43,0.2,20,0.8,256,4096,"The 2019 research paper ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya presents a novel approach to optimizing the training of sparse transformers, which are neural networks designed to handle sparse data more efficiently. Sparse transformers are particularly useful in applications like natural language processing, where many input features might be zero or not relevant.
+
+The main finding of this research paper is the introduction of a technique called ""Recursive Quantum Gradient Folding."" This technique aims to reduce the computational complexity and memory requirements of training sparse transformers by folding the gradient computation into a recursive structure. 
+
+Here's a breakdown of the key points:
+
+1. **Sparse Transformers**: These are neural networks that are optimized for handling sparse data, where many input features are zero or irrelevant. This is particularly useful in applications like natural language processing, where many words in a sentence might not contribute to the overall meaning.
+
+2. **Gradient Computation**: In training neural networks, the gradient is used to update the model parameters. The gradient computation can be computationally expensive, especially in sparse models where many parameters are zero.
+
+3. **Recursive Quantum Gradient Folding**: This technique involves folding the gradient computation into a recursive structure, which allows for more efficient computation. By doing so, it reduces the number",25.124,25122.24,6.59,25010.05,256,
+qwen2.5:3b,laptop,C01,F09,factual,3,44,0.2,20,0.8,256,4096,"The 2019 research paper ""Recursive Quantum Gradient Folding in Sparse Transformers"" by Elena Voskresenskaya presents a novel approach to reduce the computational complexity of training Transformers, which are widely used in natural language processing and other areas. The main finding of this research is the introduction of a technique called ""Recursive Quantum Gradient Folding.""
+
+### Recursive Quantum Gradient Folding (RQGF)
+
+The core idea of RQGF is to leverage quantum computing principles to optimize the training process of Transformers, specifically focusing on reducing the number of parameter updates (or gradients) that need to be computed during training. Here's how it works:
+
+1. **Quantum Gradient Folding**: In classical machine learning, the gradient of a model is computed for each parameter update. In RQGF, the gradient is ""folded"" or reused across multiple parameter updates, reducing the overall number of gradient computations. This is achieved by using quantum states to represent and manipulate the gradients.
+
+2. **Recursive Application**: The folding technique is applied recursively, meaning that the folded gradients are further folded, leading to even more efficient gradient computations. This recursive application allows for significant reductions in the number of gradient computations required for training.
+
+3. **Sparse Transformers**: The research also explores the use of sparse Transformers",24.463,24460.64,8.65,24338.51,256,
+qwen2.5:3b,laptop,C01,F10,factual,1,42,0.2,20,0.8,256,4096,"The first person to walk on Mars was NASA's Perseverance rover, which landed on Mars on the 18th of February, 2021. However, it's important to note that no human has walked on Mars yet. The first person to set foot on Mars would be a future human mission, which is not yet planned or executed.",8.224,8221.31,5.97,7455.97,75,
+qwen2.5:3b,laptop,C01,F10,factual,2,43,0.2,20,0.8,256,4096,"The first person to walk on Mars was not a human, but the rover named Curiosity. It landed on Mars on August 6, 2012 (officially landing date was August 27, 2012, due to a data transmission delay). Curiosity is part of NASA's Mars Science Laboratory mission.",7.226,7223.02,4.87,7097.66,70,
+qwen2.5:3b,laptop,C01,F10,factual,3,44,0.2,20,0.8,256,4096,"The first person to walk on Mars was the rover named Curiosity, which is part of the Mars Science Laboratory mission. Curiosity did not walk or take steps like a human would, but it did successfully land on Mars and began its mission in August 2012. Curiosity's landing was a significant achievement in space exploration, and it has been exploring the Gale Crater on Mars since then.",7.93,7928.24,5.69,7815.67,83,
+qwen2.5:3b,laptop,C01,R01,repeated,1,42,0.2,20,0.8,256,4096,"The ocean is a vast, blue expanse that covers about 71% of our planet's surface, teeming with life and forces that shape the Earth's climate and weather.",4.341,4338.21,7.37,3915.87,38,
+qwen2.5:3b,laptop,C01,R01,repeated,2,43,0.2,20,0.8,256,4096,"The ocean is a vast, blue expanse that covers about 71% of our planet's surface, teeming with life and shaping the Earth's climate and weather.",3.584,3582.78,6.96,3466.76,36,
+qwen2.5:3b,laptop,C01,R01,repeated,3,44,0.2,20,0.8,256,4096,"The ocean is a vast, profound, and endlessly fascinating body of water that covers about 71% of our planet's surface.",2.937,2934.7,8.52,2816.49,28,
+qwen2.5:3b,laptop,C01,R02,repeated,1,42,0.2,20,0.8,256,4096,Mocha Noir,0.943,940.43,7.83,308.53,4,
+qwen2.5:3b,laptop,C01,R02,repeated,2,43,0.2,20,0.8,256,4096,Mocha Noir,0.382,379.72,9.44,274.52,4,
+qwen2.5:3b,laptop,C01,R02,repeated,3,44,0.2,20,0.8,256,4096,Mocha Noir,0.397,394.2,11.52,279.54,4,
+qwen2.5:3b,laptop,C01,R03,repeated,1,42,0.2,20,0.8,256,4096,"The future of artificial intelligence is likely to be deeply integrated into every aspect of our lives, transforming industries and societies in ways we can scarcely imagine today. AI will continue to advance, becoming more sophisticated and capable of handling complex tasks that require human-like reasoning and decision-making. It will also become more accessible and user-friendly, making it easier for individuals and businesses to leverage its power. However, as AI evolves, there will be significant challenges related to ethics, privacy, and the potential impact on employment. Addressing these challenges will be crucial to harnessing the full potential of AI in a way that benefits humanity as a whole.",11.796,11793.56,6.36,11323.19,126,
+qwen2.5:3b,laptop,C01,R03,repeated,2,43,0.2,20,0.8,256,4096,"The future of artificial intelligence is likely to be deeply integrated into every aspect of our lives, transforming industries and societies in ways we can scarcely imagine today. AI will continue to advance, becoming more sophisticated and capable of handling complex tasks with greater accuracy and efficiency. It will likely play a crucial role in addressing some of the world's most pressing challenges, such as climate change, healthcare, and sustainable development. Additionally, AI will evolve to be more transparent, ethical, and explainable, ensuring that its use aligns with human values and societal norms. However, it will also bring about significant changes in employment, privacy, and governance, necessitating careful planning and regulation to ensure a positive and inclusive future.",13.697,13694.69,9.97,13579.37,141,
+qwen2.5:3b,laptop,C01,R03,repeated,3,44,0.2,20,0.8,256,4096,"The future of artificial intelligence is likely to be deeply integrated into every aspect of our lives, transforming industries and society in ways we can scarcely imagine today. AI will continue to evolve, becoming more sophisticated and capable of handling complex tasks with greater autonomy. It will likely play a crucial role in addressing some of the world's most pressing challenges, such as climate change, healthcare, and education. Additionally, AI will likely become even more accessible and user-friendly, making it easier for individuals and businesses to leverage its power. However, it's important to consider the ethical implications and ensure that AI development is guided by principles of fairness, transparency, and accountability.",12.251,12248.59,6.21,12128.61,130,
+qwen2.5:3b,laptop,C01,R04,repeated,1,42,0.2,20,0.8,256,4096,"Certainly! Here are three effective tips for studying:
+
+1. **Create a Structured Study Schedule**: Organize your study time into manageable chunks and allocate specific times for different subjects or topics. This helps in managing your time effectively and prevents procrastination. Make sure to include breaks to avoid burnout. 
+
+2. **Active Learning Techniques**: Engage actively with the material rather than passively reading through it. Techniques such as summarizing what you've learned, teaching the material to someone else, or applying the knowledge through practice problems or experiments can enhance understanding and retention.
+
+3. **Use Multiple Study Methods**: Combine different study methods such as reading, writing, listening, and visual learning. For example, you might read a chapter, then summarize it in your own words, listen to a podcast on the same topic, and finally, take a practice test. This variety can help reinforce the material in different ways and make it easier to recall information when needed.
+
+Implementing these strategies can make your study sessions more productive and effective.",20.178,20176.13,5.94,19734.32,207,
+qwen2.5:3b,laptop,C01,R04,repeated,2,43,0.2,20,0.8,256,4096,"Certainly! Here are three effective tips for studying:
+
+1. **Create a Structured Study Schedule**: Organize your study time in a way that aligns with your learning style and the material you need to cover. Break your study sessions into manageable chunks, and include short breaks to maintain your focus and energy levels. This can help prevent burnout and make the learning process more efficient.
+
+2. **Active Learning Techniques**: Engage actively with the material by summarizing information in your own words, teaching the material to someone else, or applying what you've learned to real-world scenarios. This can help reinforce your understanding and retention of the material. Active learning also makes studying more engaging and less passive.
+
+3. **Use Multiple Study Methods**: Combine different study methods such as reading, writing, listening, and visual aids. This can help you understand the material from multiple perspectives and can make the learning process more enjoyable. For instance, you might listen to an audio recording of a lecture while taking notes, or use flashcards to test your memory of key facts.
+
+Implementing these strategies can significantly enhance your study effectiveness and help you retain information more effectively.",22.577,22574.0,4.98,22427.44,231,
+qwen2.5:3b,laptop,C01,R04,repeated,3,44,0.2,20,0.8,256,4096,"Certainly! Here are three effective tips for studying:
+
+1. **Create a Structured Study Schedule**: Organize your study time in a way that maximizes your productivity and minimizes distractions. Break your study sessions into manageable chunks, and include short breaks in between. This helps maintain your focus and prevents burnout. Make sure to schedule regular breaks to rest your mind and avoid mental fatigue.
+
+2. **Use Active Learning Techniques**: Engage actively with the material you are studying. Techniques such as summarizing information in your own words, teaching the material to someone else, or creating mind maps can help reinforce your understanding. This active engagement is more effective than passive reading or listening.
+
+3. **Practice Regularly and Review Regularly**: Regular practice helps reinforce what you have learned and can help solidify the information in your memory. Additionally, regular review is crucial for retaining information over time. This could be reviewing notes, revisiting old material, or summarizing key points in your own words. Regular review also helps in identifying areas where you need more focus or practice.
+
+Implementing these strategies can significantly enhance your study effectiveness and help you retain more information over time.",22.957,22954.89,5.79,22849.82,234,
+qwen2.5:3b,laptop,C01,R05,repeated,1,42,0.2,20,0.8,256,4096,"A neural network is a type of machine learning model inspired by the structure and function of the human brain, designed to recognize patterns in data through layers of interconnected nodes, or artificial neurons, which process and transmit information.",4.541,4539.52,7.96,4101.39,44,
+qwen2.5:3b,laptop,C01,R05,repeated,2,43,0.2,20,0.8,256,4096,"A neural network is a type of machine learning model inspired by the structure and function of the human brain, consisting of layers of interconnected nodes or neurons that process information through weighted connections. These networks can learn and optimize their internal parameters to improve their performance on a specific task, such as image recognition or natural language processing.",6.617,6614.1,7.81,6498.4,64,
+qwen2.5:3b,laptop,C01,R05,repeated,3,44,0.2,20,0.8,256,4096,"A neural network is a type of machine learning model inspired by the structure and function of the human brain, consisting of layers of interconnected nodes or neurons that process information through weighted connections, adjusting these weights during training to minimize errors and improve predictions.",5.267,5258.51,6.48,5129.51,49,
+qwen2.5:3b,laptop,C01,R06,repeated,1,42,0.2,20,0.8,256,4096,Wandering Echoes,1.14,1137.67,7.7,432.01,5,
+qwen2.5:3b,laptop,C01,R06,repeated,2,43,0.2,20,0.8,256,4096,The Echo of Silent Hope,0.724,719.8,7.75,561.35,6,
+qwen2.5:3b,laptop,C01,R06,repeated,3,44,0.2,20,0.8,256,4096,The Echo of Silent Steps,0.698,695.96,11.24,560.09,6,
+qwen2.5:3b,laptop,C01,R07,repeated,1,42,0.2,20,0.8,256,4096,102,0.989,986.48,8.66,320.28,4,
+qwen2.5:3b,laptop,C01,R07,repeated,2,43,0.2,20,0.8,256,4096,102,0.407,404.06,6.84,295.05,4,
+qwen2.5:3b,laptop,C01,R07,repeated,3,44,0.2,20,0.8,256,4096,102,0.403,400.73,5.62,296.08,4,
+qwen2.5:3b,laptop,C01,R08,repeated,1,42,0.2,20,0.8,256,4096,cold,0.704,700.75,10.01,101.4,2,
+qwen2.5:3b,laptop,C01,R08,repeated,2,43,0.2,20,0.8,256,4096,cold,0.271,268.23,7.21,130.57,2,
+qwen2.5:3b,laptop,C01,R08,repeated,3,44,0.2,20,0.8,256,4096,cold,0.288,287.74,10.03,140.3,2,
+qwen2.5:3b,laptop,C01,R09,repeated,1,42,0.2,20,0.8,256,4096,Red,0.843,840.65,15.82,105.06,2,
+qwen2.5:3b,laptop,C01,R09,repeated,2,43,0.2,20,0.8,256,4096,Red,0.22,217.54,6.02,103.37,2,
+qwen2.5:3b,laptop,C01,R09,repeated,3,44,0.2,20,0.8,256,4096,Red,0.236,233.64,7.94,113.4,2,
+qwen2.5:3b,laptop,C01,R10,repeated,1,42,0.2,20,0.8,256,4096,"A sunrise is a breathtaking moment when the sun rises above the horizon, painting the sky with a spectrum of warm hues, and illuminating the world in a soft, golden glow.",4.344,4340.76,7.81,3811.45,37,
+qwen2.5:3b,laptop,C01,R10,repeated,2,43,0.2,20,0.8,256,4096,"A sunrise is a breathtaking moment when the first glimpse of the sun breaks through the horizon, painting the sky with vibrant hues of orange, pink, and gold, and signaling the dawn of a new day.",3.874,3871.95,9.01,3749.03,42,
+qwen2.5:3b,laptop,C01,R10,repeated,3,44,0.2,20,0.8,256,4096,"A sunrise is a breathtaking moment when the sun rises above the horizon, painting the sky with a spectrum of warm colors and light, signaling the beginning of a new day.",3.191,3188.5,7.65,3070.44,35,
+qwen2.5:3b,laptop,C01,S01,structured,1,42,0.2,20,0.8,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",2.582,2579.41,6.01,1698.88,19,
+qwen2.5:3b,laptop,C01,S01,structured,2,43,0.2,20,0.8,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",2.139,2136.61,6.28,2032.89,19,
+qwen2.5:3b,laptop,C01,S01,structured,3,44,0.2,20,0.8,256,4096,"{""country"": ""France"", ""capital"": ""Paris"", ""continent"": ""Europe""}",1.904,1902.07,6.27,1790.82,19,
+qwen2.5:3b,laptop,C01,S02,structured,1,42,0.2,20,0.8,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",2.858,2855.72,5.13,1995.27,21,
+qwen2.5:3b,laptop,C01,S02,structured,2,43,0.2,20,0.8,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",2.3,2297.51,13.38,2174.65,21,
+qwen2.5:3b,laptop,C01,S02,structured,3,44,0.2,20,0.8,256,4096,"{""name"": ""Oxygen"", ""symbol"": ""O"", ""atomic_number"": 8}",2.179,2173.97,11.74,2037.15,21,
+qwen2.5:3b,laptop,C01,S03,structured,1,42,0.2,20,0.8,256,4096,"{
+  ""title"": ""Pride and Prejudice"",
+  ""author"": ""Jane Austen"",
+  ""year"": 1813
+}",4.068,4065.85,6.01,3132.6,34,
+qwen2.5:3b,laptop,C01,S03,structured,2,43,0.2,20,0.8,256,4096,"{
+  ""title"": ""Pride and Prejudice"",
+  ""author"": ""Jane Austen"",
+  ""year"": 1813
+}",3.669,3666.93,5.75,3560.86,34,
+qwen2.5:3b,laptop,C01,S03,structured,3,44,0.2,20,0.8,256,4096,"{
+  ""title"": ""Pride and Prejudice"",
+  ""author"": ""Jane Austen"",
+  ""year"": 1813
+}",3.424,3420.5,7.49,3302.01,34,
+qwen2.5:3b,laptop,C01,S04,structured,1,42,0.2,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",3.052,3049.64,7.45,2267.17,24,
+qwen2.5:3b,laptop,C01,S04,structured,2,43,0.2,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",2.285,2283.28,7.12,2160.33,24,
+qwen2.5:3b,laptop,C01,S04,structured,3,44,0.2,20,0.8,256,4096,"{""planet"": ""Jupiter"", ""order_from_sun"": 5, ""is_gas_giant"": true}",2.276,2273.84,6.18,2168.56,24,
+qwen2.5:3b,laptop,C01,S05,structured,1,42,0.2,20,0.8,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991""}",3.47,3468.12,7.92,2675.95,28,
+qwen2.5:3b,laptop,C01,S05,structured,2,43,0.2,20,0.8,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991""}",2.618,2615.76,6.31,2499.95,28,
+qwen2.5:3b,laptop,C01,S05,structured,3,44,0.2,20,0.8,256,4096,"{""language"": ""Python"", ""creator"": ""Guido van Rossum"", ""first_released"": ""1991""}",2.858,2856.11,6.44,2740.38,28,
+qwen2.5:3b,laptop,C01,S06,structured,1,42,0.2,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",3.281,3278.59,6.79,2307.87,22,
+qwen2.5:3b,laptop,C01,S06,structured,2,43,0.2,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",2.116,2114.15,9.6,1994.76,22,
+qwen2.5:3b,laptop,C01,S06,structured,3,44,0.2,20,0.8,256,4096,"{""fruit"": ""lemon"", ""color"": ""yellow"", ""is_citrus"": true}",2.056,2053.84,6.06,1942.36,22,
+qwen2.5:3b,laptop,C01,S07,structured,1,42,0.2,20,0.8,256,4096,"[""{\""day\"":1,\""number\"":1}"",""{\""day\"":2,\""number\"":2}"",""{\""day\"":3,\""number\"":3}""]",4.557,4552.96,7.02,3117.7,32,
+qwen2.5:3b,laptop,C01,S07,structured,2,43,0.2,20,0.8,256,4096,"[""{\""day\"":1, \""number\"":1}"", ""{\""day\"":2, \""number\"":2}"", ""{\""day\"":3, \""number\"":3}""]",3.206,3203.6,8.28,3060.58,33,
+qwen2.5:3b,laptop,C01,S07,structured,3,44,0.2,20,0.8,256,4096,"[""{\""day\"":1, \""number\"":1}"", ""{\""day\"":2, \""number\"":2}"", ""{\""day\"":3, \""number\"":3}""]",3.574,3571.54,7.11,3461.58,33,
+qwen2.5:3b,laptop,C01,S08,structured,1,42,0.2,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",4.578,4575.98,6.64,2728.77,26,
+qwen2.5:3b,laptop,C01,S08,structured,2,43,0.2,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",2.755,2753.01,5.88,2638.61,26,
+qwen2.5:3b,laptop,C01,S08,structured,3,44,0.2,20,0.8,256,4096,"{""student"": {""name"": ""Ali"", ""age"": 22}, ""courses"": [""Math"", ""Physics""]}",2.813,2809.9,9.79,2699.77,26,
+qwen2.5:3b,laptop,C01,S09,structured,1,42,0.2,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",3.448,3446.09,6.25,2638.27,25,
+qwen2.5:3b,laptop,C01,S09,structured,2,43,0.2,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",2.742,2739.12,6.46,2630.17,25,
+qwen2.5:3b,laptop,C01,S09,structured,3,44,0.2,20,0.8,256,4096,"{""shape"": ""triangle"", ""sides"": 3, ""angle_sum_degrees"": 180}",2.62,2618.41,12.05,2459.22,25,
+qwen2.5:3b,laptop,C01,S10,structured,1,42,0.2,20,0.8,256,4096,"{
+    ""answer"": 14,
+    ""confidence"": 1
+}",3.089,3086.09,7.32,1780.05,18,
+qwen2.5:3b,laptop,C01,S10,structured,2,43,0.2,20,0.8,256,4096,"{
+    ""answer"": 14,
+    ""confidence"": 1
+}",1.76,1757.5,8.32,1616.31,18,
+qwen2.5:3b,laptop,C01,S10,structured,3,44,0.2,20,0.8,256,4096,"{
+    ""answer"": 14,
+    ""confidence"": 1
+}",1.734,1731.89,11.86,1629.54,18,

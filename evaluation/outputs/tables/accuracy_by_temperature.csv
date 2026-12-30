@@ -1,0 +1,7 @@
+model,temperature,scored,correct,accuracy
+llama3.2:latest,0.2,108,108,1.0
+llama3.2:latest,0.7,108,108,1.0
+llama3.2:latest,1.0,108,108,1.0
+qwen2.5:3b,0.2,108,108,1.0
+qwen2.5:3b,0.7,108,108,1.0
+qwen2.5:3b,1.0,108,108,1.0

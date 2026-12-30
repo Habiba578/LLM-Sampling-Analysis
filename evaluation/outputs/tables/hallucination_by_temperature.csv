@@ -1,0 +1,7 @@
+model,temperature,outputs,hallucinated,hallucination_rate,strict_only,strict_rate
+llama3.2:latest,0.2,36,0,0.0,0,0.0
+llama3.2:latest,0.7,36,2,0.056,0,0.0
+llama3.2:latest,1.0,36,2,0.056,0,0.0
+qwen2.5:3b,0.2,36,24,0.667,16,0.444
+qwen2.5:3b,0.7,36,21,0.583,8,0.222
+qwen2.5:3b,1.0,36,21,0.583,10,0.278

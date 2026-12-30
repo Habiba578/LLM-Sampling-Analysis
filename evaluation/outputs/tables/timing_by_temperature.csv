@@ -1,0 +1,7 @@
+model,temperature,median_time_sec
+llama3.2:latest,0.2,0.321
+llama3.2:latest,0.7,0.342
+llama3.2:latest,1.0,0.352
+qwen2.5:3b,0.2,0.296
+qwen2.5:3b,0.7,0.323
+qwen2.5:3b,1.0,0.325

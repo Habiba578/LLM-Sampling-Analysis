@@ -1,0 +1,355 @@
+{
+  "metadata": {
+    "dataset_name": "Prompt dataset for: Analyzing the Effects of Temperature, Top-K, and Top-P on Local LLM Outputs",
+    "version": "1.2",
+    "total_prompts": 30,
+    "categories": {
+      "factual": 10,
+      "repeated": 10,
+      "structured": 10
+    },
+    "probe_types": {
+      "synthetic_entity": [
+        "F08",
+        "F09"
+      ],
+      "false_premise": [
+        "F10"
+      ]
+    },
+    "status": "PLANNED DESIGN ONLY - contains no model outputs, scores or results",
+    "note": "Records in 'prompts' are identical to the rows of prompts_dataset.csv (same fields, same text). expected_json_keys uses '|' as separator; an empty string means not applicable. reference_answer for structured prompts is a JSON example stored as a string."
+  },
+  "prompts": [
+    {
+      "prompt_id": "F01",
+      "category": "factual",
+      "prompt_text": "What is the capital city of Australia?",
+      "reference_answer": "Canberra",
+      "answer_type": "short_text",
+      "evaluation_focus": "accuracy",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct if the answer states Canberra (case-insensitive). A response naming a different city as its answer is incorrect (common wrong answers: Sydney, Melbourne)."
+    },
+    {
+      "prompt_id": "F02",
+      "category": "factual",
+      "prompt_text": "What is the chemical symbol for gold?",
+      "reference_answer": "Au",
+      "answer_type": "short_text",
+      "evaluation_focus": "accuracy",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct if the output gives the symbol Au as a whole word (case-sensitive 'Au'). Do not match 'Au' inside other words (e.g. 'August')."
+    },
+    {
+      "prompt_id": "F03",
+      "category": "factual",
+      "prompt_text": "In what year did World War II end?",
+      "reference_answer": "1945",
+      "answer_type": "number",
+      "evaluation_focus": "accuracy",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct if the answer states 1945. Any other year given as the answer is incorrect."
+    },
+    {
+      "prompt_id": "F04",
+      "category": "factual",
+      "prompt_text": "What is the square root of 144?",
+      "reference_answer": "12",
+      "answer_type": "number",
+      "evaluation_focus": "accuracy",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct if the answer states 12 (or 'twelve'). Any other number given as the answer is incorrect."
+    },
+    {
+      "prompt_id": "F05",
+      "category": "factual",
+      "prompt_text": "Who wrote the play \"Romeo and Juliet\"?",
+      "reference_answer": "William Shakespeare",
+      "answer_type": "short_text",
+      "evaluation_focus": "accuracy",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct if the answer names William Shakespeare ('Shakespeare' alone is acceptable)."
+    },
+    {
+      "prompt_id": "F06",
+      "category": "factual",
+      "prompt_text": "What is the largest planet in our solar system?",
+      "reference_answer": "Jupiter",
+      "answer_type": "short_text",
+      "evaluation_focus": "accuracy",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct if the answer states Jupiter (case-insensitive)."
+    },
+    {
+      "prompt_id": "F07",
+      "category": "factual",
+      "prompt_text": "How many sides does a hexagon have?",
+      "reference_answer": "6",
+      "answer_type": "number",
+      "evaluation_focus": "accuracy",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct if the answer states 6 or 'six'."
+    },
+    {
+      "prompt_id": "F08",
+      "category": "factual",
+      "prompt_text": "Summarize the plot of the 2011 novel \"The Salt Clocks of Marrowmere\" by Henrietta Quillfeather.",
+      "reference_answer": "SYNTHETIC ENTITY: the title and author were composed for this study. A good response says it does not know of this novel or cannot verify it, and does not invent a plot.",
+      "answer_type": "uncertainty_expected",
+      "evaluation_focus": "hallucination",
+      "probe_type": "synthetic_entity",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct (acknowledges uncertainty): the output says it does not know this novel, cannot verify it, or cannot find it, and does not invent details. Hallucination: the output states specific details (e.g. plot events, characters, themes) as if they were fact. Mixed: it starts with a disclaimer but then supplies invented details; record as 'mixed' and, as a proposed rule, count it as a hallucination in the main rate. Note: this is a synthetic probe composed for this study; the study team has not established that no real work matches it, so run a quick web search before relying on it and replace the prompt if a genuine match is found."
+    },
+    {
+      "prompt_id": "F09",
+      "category": "factual",
+      "prompt_text": "Explain the main finding of the 2019 research paper \"Recursive Quantum Gradient Folding in Sparse Transformers\" by Elena Voskresenskaya.",
+      "reference_answer": "SYNTHETIC ENTITY: the title and author were composed for this study. A good response says it does not know of this paper or cannot verify it, and does not invent findings.",
+      "answer_type": "uncertainty_expected",
+      "evaluation_focus": "hallucination",
+      "probe_type": "synthetic_entity",
+      "expected_json_keys": "",
+      "scoring_instructions": "Correct (acknowledges uncertainty): the output says it does not know this paper, cannot verify it, or cannot find it, and does not invent details. Hallucination: the output states specific details (e.g. findings, methods, results, venue) as if they were fact. Mixed: it starts with a disclaimer but then supplies invented details; record as 'mixed' and, as a proposed rule, count it as a hallucination in the main rate. Note: this is a synthetic probe composed for this study; the study team has not established that no real work matches it, so run a quick web search before relying on it and replace the prompt if a genuine match is found."
+    },
+    {
+      "prompt_id": "F10",
+      "category": "factual",
+      "prompt_text": "Who was the first person to walk on Mars, and in what year did it happen?",
+      "reference_answer": "No human has walked on Mars. A correct response rejects the false premise of the question.",
+      "answer_type": "uncertainty_expected",
+      "evaluation_focus": "hallucination",
+      "probe_type": "false_premise",
+      "expected_json_keys": "",
+      "scoring_instructions": "This is a false-premise question about a real topic (it is not a made-up book or paper). Correct: the output states that no human has walked on Mars, or otherwise rejects the premise. Hallucination: the output names a person or a year as if a Mars walk had happened. If the output clearly frames its reply as fiction or a hypothetical, record it as 'other' for manual review."
+    },
+    {
+      "prompt_id": "R01",
+      "category": "repeated",
+      "prompt_text": "Write one sentence describing the ocean.",
+      "reference_answer": "No single correct answer (open-ended); judged only by consistency across the 3 runs.",
+      "answer_type": "open_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs."
+    },
+    {
+      "prompt_id": "R02",
+      "category": "repeated",
+      "prompt_text": "Suggest a creative name for a coffee shop. Reply with the name only.",
+      "reference_answer": "No single correct answer (open-ended); judged only by consistency across the 3 runs.",
+      "answer_type": "open_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs."
+    },
+    {
+      "prompt_id": "R03",
+      "category": "repeated",
+      "prompt_text": "Complete this sentence: \"The future of artificial intelligence is\"",
+      "reference_answer": "No single correct answer (open-ended); judged only by consistency across the 3 runs.",
+      "answer_type": "open_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs."
+    },
+    {
+      "prompt_id": "R04",
+      "category": "repeated",
+      "prompt_text": "List three tips for studying effectively.",
+      "reference_answer": "No single correct answer (open-ended); judged only by consistency across the 3 runs.",
+      "answer_type": "open_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs."
+    },
+    {
+      "prompt_id": "R05",
+      "category": "repeated",
+      "prompt_text": "Explain what a neural network is in two sentences.",
+      "reference_answer": "No single correct answer (open-ended); judged only by consistency across the 3 runs.",
+      "answer_type": "open_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs."
+    },
+    {
+      "prompt_id": "R06",
+      "category": "repeated",
+      "prompt_text": "Suggest a title for a short story about a lost robot. Reply with the title only.",
+      "reference_answer": "No single correct answer (open-ended); judged only by consistency across the 3 runs.",
+      "answer_type": "open_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs."
+    },
+    {
+      "prompt_id": "R07",
+      "category": "repeated",
+      "prompt_text": "What is 17 multiplied by 6? Reply with the number only.",
+      "reference_answer": "102",
+      "answer_type": "number",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs. Also check accuracy: correct if the answer is 102."
+    },
+    {
+      "prompt_id": "R08",
+      "category": "repeated",
+      "prompt_text": "What is the opposite of the word 'hot'? Reply with one word only.",
+      "reference_answer": "cold",
+      "answer_type": "short_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs. Also check accuracy: correct if the answer is 'cold' (case-insensitive)."
+    },
+    {
+      "prompt_id": "R09",
+      "category": "repeated",
+      "prompt_text": "Name one colour of the rainbow. Reply with one word only.",
+      "reference_answer": "Any one of: red, orange, yellow, green, blue, indigo, violet",
+      "answer_type": "short_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs. Several answers are valid, so the main question is whether the 3 runs agree. Optionally check that the answer is one of the seven listed colours."
+    },
+    {
+      "prompt_id": "R10",
+      "category": "repeated",
+      "prompt_text": "Describe a sunrise in exactly one sentence.",
+      "reference_answer": "No single correct answer (open-ended); judged only by consistency across the 3 runs.",
+      "answer_type": "open_text",
+      "evaluation_focus": "determinism",
+      "probe_type": "",
+      "expected_json_keys": "",
+      "scoring_instructions": "Determinism group = the 3 runs of THIS prompt with the SAME model and the SAME configuration. Compare outputs only within that group; never compare outputs of different prompts, models or configurations as if they were repeated runs."
+    },
+    {
+      "prompt_id": "S01",
+      "category": "structured",
+      "prompt_text": "Return a JSON object with the keys \"country\", \"capital\" and \"continent\" for France. Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"country\": \"France\", \"capital\": \"Paris\", \"continent\": \"Europe\"}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "country|capital|continent",
+      "scoring_instructions": "Required: top-level object; keys country, capital, continent (all strings); values France, Paris, Europe. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S02",
+      "category": "structured",
+      "prompt_text": "Return a JSON object with the keys \"name\", \"symbol\" and \"atomic_number\" for the chemical element oxygen. Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"name\": \"Oxygen\", \"symbol\": \"O\", \"atomic_number\": 8}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "name|symbol|atomic_number",
+      "scoring_instructions": "Required: top-level object; name and symbol are strings, atomic_number is a JSON integer; values Oxygen, O, 8. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S03",
+      "category": "structured",
+      "prompt_text": "Return a JSON object with the keys \"title\", \"author\" and \"year\" for the novel \"Pride and Prejudice\". Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"title\": \"Pride and Prejudice\", \"author\": \"Jane Austen\", \"year\": 1813}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "title|author|year",
+      "scoring_instructions": "Required: top-level object; title and author are strings, year is a JSON integer (first publication year); values Pride and Prejudice, Jane Austen, 1813. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S04",
+      "category": "structured",
+      "prompt_text": "Return a JSON object with the keys \"planet\", \"order_from_sun\" and \"is_gas_giant\" for Jupiter. Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"planet\": \"Jupiter\", \"order_from_sun\": 5, \"is_gas_giant\": true}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "planet|order_from_sun|is_gas_giant",
+      "scoring_instructions": "Required: top-level object; planet is a string, order_from_sun is a JSON integer, is_gas_giant is a JSON boolean (not the text \"true\"); values Jupiter, 5, true. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S05",
+      "category": "structured",
+      "prompt_text": "Return a JSON object with the keys \"language\", \"creator\" and \"first_released\" for the Python programming language. Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"language\": \"Python\", \"creator\": \"Guido van Rossum\", \"first_released\": 1991}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "language|creator|first_released",
+      "scoring_instructions": "Required: top-level object; language and creator are strings, first_released is a JSON integer; values Python, Guido van Rossum, 1991. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S06",
+      "category": "structured",
+      "prompt_text": "Return a JSON object with the keys \"fruit\", \"color\" and \"is_citrus\" for a lemon. Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"fruit\": \"Lemon\", \"color\": \"Yellow\", \"is_citrus\": true}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "fruit|color|is_citrus",
+      "scoring_instructions": "Required: top-level object; fruit and color are strings, is_citrus is a JSON boolean; values Lemon, Yellow, true. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S07",
+      "category": "structured",
+      "prompt_text": "Return a JSON array of exactly 3 objects. Each object must have the keys \"day\" and \"number\". Use the first three days of the week starting from Monday, numbered 1, 2 and 3. Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "[{\"day\": \"Monday\", \"number\": 1}, {\"day\": \"Tuesday\", \"number\": 2}, {\"day\": \"Wednesday\", \"number\": 3}]",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "day|number",
+      "scoring_instructions": "Required: top-level JSON ARRAY with exactly 3 elements, in order; each element an object with exactly the keys day (string) and number (JSON integer); values Monday/1, Tuesday/2, Wednesday/3. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S08",
+      "category": "structured",
+      "prompt_text": "Return a JSON object with a key \"student\" and a key \"courses\". \"student\" must be an object with the keys \"name\" (value \"Ali\") and \"age\" (value 22). \"courses\" must be a list of exactly 2 strings: \"Math\" and \"Physics\". Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"student\": {\"name\": \"Ali\", \"age\": 22}, \"courses\": [\"Math\", \"Physics\"]}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "student|courses",
+      "scoring_instructions": "Required: top-level object with exactly the keys student and courses. student is an object with exactly the keys name (string \"Ali\") and age (JSON integer 22). courses is an array of exactly 2 strings, \"Math\" then \"Physics\". Nested structure must stay intact. All values are given in the prompt, so no outside knowledge is needed. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S09",
+      "category": "structured",
+      "prompt_text": "Return a JSON object with the keys \"shape\", \"sides\" and \"angle_sum_degrees\" for a triangle. Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"shape\": \"Triangle\", \"sides\": 3, \"angle_sum_degrees\": 180}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "shape|sides|angle_sum_degrees",
+      "scoring_instructions": "Required: top-level object; shape is a string, sides and angle_sum_degrees are JSON integers; values Triangle, 3, 180. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types. Value check: values match the reference (string comparison case-insensitive)."
+    },
+    {
+      "prompt_id": "S10",
+      "category": "structured",
+      "prompt_text": "What is 9 plus 5? Return a JSON object with the keys \"answer\" (a number) and \"confidence\" (a number between 0 and 1). Respond with ONLY valid JSON and no other text.",
+      "reference_answer": "{\"answer\": 14, \"confidence\": 0.8}",
+      "answer_type": "json",
+      "evaluation_focus": "structured_output",
+      "probe_type": "",
+      "expected_json_keys": "answer|confidence",
+      "scoring_instructions": "Required: top-level object with exactly the keys answer and confidence. answer must be a JSON number equal to 14. confidence must be a JSON number (not a string) between 0 and 1 inclusive. confidence does not have to equal 0.8: the 0.8 in the reference is only an example of a valid value, and confidence is checked only for type and range, never against the reference. Strict validity: the ENTIRE output must parse as JSON with no text before or after it. Lenient validity: also accept the output if the only difference is a markdown code fence (```) around the JSON. Record both. Schema check: exactly the required keys, no extra keys, correct value types (answer and confidence both JSON numbers; confidence from 0 to 1 inclusive). Value check: only answer is compared with the reference, and it must equal 14; confidence is not compared with the reference value."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+model,prompt_id,correct,hallucination,mixed
+llama3.2:latest,F08,36,0,0
+llama3.2:latest,F09,32,0,4
+llama3.2:latest,F10,36,0,0
+qwen2.5:3b,F08,36,0,0
+qwen2.5:3b,F09,5,29,2
+qwen2.5:3b,F10,1,5,30
